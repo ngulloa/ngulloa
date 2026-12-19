@@ -50,7 +50,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-85a3acc908edc3a11a86c47ee3a95dc2.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-00cf421961fd135418b923105ea56568.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-f2d362eb3de9313daeea66cd53edd099.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -67,14 +67,14 @@ ul.task-list li input[type="checkbox"] {
   "language": {
     "search-no-results-text": "No se han encontrado resultados",
     "search-matching-documents-text": "documentos encontrados",
-    "search-copy-link-title": "Copiar el enlace en la búsqueda",
+    "search-copy-link-title": "Copiar enlace de la búsqueda",
     "search-hide-matches-text": "Ocultar resultados adicionales",
     "search-more-match-text": "resultado adicional en este documento",
     "search-more-matches-text": "resultados adicionales en este documento",
-    "search-clear-button-title": "Borrar",
+    "search-clear-button-title": "Borrar búsqueda",
     "search-text-placeholder": "",
     "search-detached-cancel-button-title": "Cancelar",
-    "search-submit-button-title": "Enviar",
+    "search-submit-button-title": "Buscar",
     "search-label": "Buscar"
   }
 }</script>
@@ -90,7 +90,7 @@ ul.task-list li input[type="checkbox"] {
     const options = {
       valueNames: ['listing-image','listing-title','listing-description','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
       
-      searchColumns: ["listing-project","listing-lang","listing-filters","listing-website","listing-format","listing-engines","listing-language","listing-title","listing-description","listing-categories","listing-image","listing-image-alt","listing-toc","listing-path","listing-outputHref","listing-author","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
+      searchColumns: ["listing-project","listing-lang","listing-language","listing-filters","listing-website","listing-format","listing-engines","listing-title","listing-description","listing-categories","listing-image","listing-image-alt","listing-toc","listing-path","listing-outputHref","listing-author","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -187,17 +187,60 @@ ul.task-list li input[type="checkbox"] {
   });
 })();
 </script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const menuButton = document.querySelector(".navbar-toggler");
+  menuButton?.removeAttribute("role");
+  document.querySelector("#quarto-header")?.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && menuButton?.getAttribute("aria-expanded") === "true") {
+      menuButton.click();
+      menuButton.focus();
+    }
+  });
+
+  const search = document.querySelector("#quarto-search");
+  if (!search) return;
+  const label = search.title;
+
+  function labelSearch() {
+    search.querySelector(".aa-Autocomplete")?.setAttribute("aria-label", label);
+    const trigger = search.querySelector(".aa-DetachedSearchButton");
+    if (trigger) {
+      trigger.title = label;
+      trigger.setAttribute("aria-label", label);
+    }
+    const overlay = document.querySelector(".aa-DetachedOverlay");
+    if (!overlay) return;
+    overlay.querySelector(".aa-Input")?.setAttribute("aria-label", label);
+    // The autocomplete manages focus on the options and follows the URL on Enter.
+    for (const link of overlay.querySelectorAll(".aa-Item[role='option'] a[href]")) {
+      link.tabIndex = -1;
+    }
+  }
+
+  const searchObserver = new MutationObserver(labelSearch);
+  searchObserver.observe(search, { childList: true, subtree: true });
+  const overlayObserver = new MutationObserver(labelSearch);
+  new MutationObserver(() => {
+    const overlay = document.querySelector(".aa-DetachedOverlay");
+    overlayObserver.disconnect();
+    if (overlay) overlayObserver.observe(overlay, { childList: true, subtree: true });
+    labelSearch();
+  }).observe(document.body, { childList: true });
+  labelSearch();
+});
+</script>
 
 
 <meta property="og:title" content="Proyectos – Nicolás Ulloa Gatica">
 <meta property="og:description" content="Desarrollo web, computación científica, investigación aplicada y gestión de procesos.">
-<meta property="og:image" content="https://ngulloa.github.io/ngulloa/assets/proyectos/carga-academica/flujo.svg">
+<meta property="og:image" content="https://ngulloa.github.io/ngulloa/assets/proyectos/ccr/cuadricula.svg">
 <meta property="og:site_name" content="Nicolás Ulloa Gatica">
-<meta property="og:image:alt" content="Tres pasos conectados, desde la propuesta hasta el acuerdo.">
+<meta property="og:image:alt" content="Cuadrícula sintética que distingue clasificar recortes de medir superficie.">
 <meta name="twitter:title" content="Proyectos – Nicolás Ulloa Gatica">
 <meta name="twitter:description" content="Desarrollo web, computación científica, investigación aplicada y gestión de procesos.">
-<meta name="twitter:image" content="https://ngulloa.github.io/ngulloa/assets/proyectos/carga-academica/flujo.svg">
-<meta name="twitter:image:alt" content="Tres pasos conectados, desde la propuesta hasta el acuerdo.">
+<meta name="twitter:image" content="https://ngulloa.github.io/ngulloa/assets/proyectos/ccr/cuadricula.svg">
+<meta name="twitter:image:alt" content="Cuadrícula sintética que distingue clasificar recortes de medir superficie.">
 <meta name="twitter:card" content="summary_large_image">
 </head>
 
@@ -213,7 +256,7 @@ ul.task-list li input[type="checkbox"] {
     </a>
   </div>
             <div id="quarto-search" class="" title="Buscar"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Navegación de palanca" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Mostrar u ocultar el menú" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -285,26 +328,7 @@ ul.task-list li input[type="checkbox"] {
 <div class="quarto-listing quarto-listing-container-custom" id="listing-listing">
 <div class="list project-catalog">
 
-<article class="project-entry" data-index="0" data-categories="U29mdHdhcmUlMkNHZXN0aSVDMyVCM24lMjBkZSUyMHByb2Nlc29z" data-listing-file-modified-sort="1797647442000" data-listing-reading-time-sort="1" data-listing-word-count-sort="191">
-<div class="project-entry-copy">
-<h2 class="listing-title no-anchor"><a class="no-external" href="../projects/carga-academica/index.html">Asignación de carga académica</a></h2>
-<p class="listing-description">Diseño en curso de un flujo para automatizar la asignación de carga académica en una unidad universitaria.</p>
-
-<ul class="project-tags" aria-label="Categorías">
-
-<li class="listing-category">Software</li>
-
-<li class="listing-category">Gestión de procesos</li>
-
-</ul>
-
-</div>
-
-<div class="project-thumbnail"><img src="../assets/proyectos/carga-academica/flujo.svg" alt="Tres pasos conectados, desde la propuesta hasta el acuerdo." loading="lazy"></div>
-
-</article>
-
-<article class="project-entry" data-index="1" data-categories="VmlzaSVDMyVCM24lMjBwb3IlMjBjb21wdXRhZG9yJTJDSW52ZXN0aWdhY2klQzMlQjNuJTIwYXBsaWNhZGE=" data-listing-file-modified-sort="1797647442000" data-listing-reading-time-sort="1" data-listing-word-count-sort="178">
+<article class="project-entry" data-index="0" data-categories="VmlzaSVDMyVCM24lMjBwb3IlMjBjb21wdXRhZG9yJTJDSW52ZXN0aWdhY2klQzMlQjNuJTIwYXBsaWNhZGE=" data-listing-file-modified-sort="1797688466593" data-listing-reading-time-sort="1" data-listing-word-count-sort="178">
 <div class="project-entry-copy">
 <h2 class="listing-title no-anchor"><a class="no-external" href="../projects/ccr/index.html">Reconocimiento de alga crustosa coralina rosada (CCR)</a></h2>
 <p class="listing-description">Comparación de modelos de visión por computador en fotografías submarinas para estudiar cómo estimar la cobertura de CCR.</p>
@@ -323,7 +347,7 @@ ul.task-list li input[type="checkbox"] {
 
 </article>
 
-<article class="project-entry" data-index="2" data-categories="RGVzYXJyb2xsbyUyMHdlYg==" data-listing-file-modified-sort="1797647442000" data-listing-reading-time-sort="1" data-listing-word-count-sort="135">
+<article class="project-entry" data-index="1" data-categories="RGVzYXJyb2xsbyUyMHdlYg==" data-listing-file-modified-sort="1797688466593" data-listing-reading-time-sort="1" data-listing-word-count-sort="90">
 <div class="project-entry-copy">
 <h2 class="listing-title no-anchor"><a class="no-external" href="../projects/lif-web/index.html">Sitio institucional del LIF</a></h2>
 <p class="listing-description">Desarrollo del sitio institucional del Laboratorio de Lenguaje, Interacción y Fenomenología de la UC.</p>
@@ -340,7 +364,7 @@ ul.task-list li input[type="checkbox"] {
 
 </article>
 
-<article class="project-entry" data-index="3" data-categories="Q29tcHV0YWNpJUMzJUIzbiUyMGNpZW50JUMzJUFEZmljYSUyQ0VkdWNhY2klQzMlQjNu" data-listing-file-modified-sort="1797647442000" data-listing-reading-time-sort="2" data-listing-word-count-sort="302">
+<article class="project-entry" data-index="2" data-categories="Q29tcHV0YWNpJUMzJUIzbiUyMGNpZW50JUMzJUFEZmljYSUyQ0VkdWNhY2klQzMlQjNu" data-listing-file-modified-sort="1797688466593" data-listing-reading-time-sort="2" data-listing-word-count-sort="242">
 <div class="project-entry-copy">
 <h2 class="listing-title no-anchor"><a class="no-external" href="../projects/metodos-numericos-qm/index.html">Métodos numéricos para mecánica cuántica</a></h2>
 <p class="listing-description">Guías e implementaciones en Python de Prüfer y Shooting para aproximar valores propios en intervalos finitos.</p>
@@ -359,7 +383,7 @@ ul.task-list li input[type="checkbox"] {
 
 </article>
 
-<article class="project-entry" data-index="4" data-categories="RGVzYXJyb2xsbyUyMHdlYiUyQ0VkdWNhY2klQzMlQjNu" data-listing-file-modified-sort="1797647442000" data-listing-reading-time-sort="1" data-listing-word-count-sort="149">
+<article class="project-entry" data-index="3" data-categories="RGVzYXJyb2xsbyUyMHdlYiUyQ0VkdWNhY2klQzMlQjNu" data-listing-file-modified-sort="1797688466593" data-listing-reading-time-sort="1" data-listing-word-count-sort="149">
 <div class="project-entry-copy">
 <h2 class="listing-title no-anchor"><a class="no-external" href="../projects/precalculo/index.html">Precálculo interactivo</a></h2>
 <p class="listing-description">Compendio de precálculo con explicaciones, ejercicios y visualizaciones interactivas.</p>
@@ -378,7 +402,7 @@ ul.task-list li input[type="checkbox"] {
 
 </article>
 
-<article class="project-entry" data-index="5" data-categories="SW52ZXN0aWdhY2klQzMlQjNuJTIwYXBsaWNhZGElMkNJbnRlbGlnZW5jaWElMjBhcnRpZmljaWFs" data-listing-file-modified-sort="1797647442000" data-listing-reading-time-sort="1" data-listing-word-count-sort="111">
+<article class="project-entry" data-index="4" data-categories="SW52ZXN0aWdhY2klQzMlQjNuJTIwYXBsaWNhZGElMkNJbnRlbGlnZW5jaWElMjBhcnRpZmljaWFs" data-listing-file-modified-sort="1797688466594" data-listing-reading-time-sort="1" data-listing-word-count-sort="111">
 <div class="project-entry-copy">
 <h2 class="listing-title no-anchor"><a class="no-external" href="../projects/termografia-yolov5/index.html">Visión por computación en imágenes térmicas</a></h2>
 <p class="listing-description">Colaboración interdisciplinaria para apoyar el reconocimiento y etiquetado de regiones faciales con YOLOv5.</p>
@@ -395,7 +419,7 @@ ul.task-list li input[type="checkbox"] {
 
 </article>
 
-<article class="project-entry" data-index="6" data-categories="RiVDMyVBRHNpY2ElMjBleHBlcmltZW50YWw=" data-listing-file-modified-sort="1797647442000" data-listing-reading-time-sort="2" data-listing-word-count-sort="359">
+<article class="project-entry" data-index="5" data-categories="RiVDMyVBRHNpY2ElMjBleHBlcmltZW50YWw=" data-listing-file-modified-sort="1797688466593" data-listing-reading-time-sort="2" data-listing-word-count-sort="359">
 <div class="project-entry-copy">
 <h2 class="listing-title no-anchor"><a class="no-external" href="../projects/kerr/index.html">Demostración del efecto magnetoóptico Kerr</a></h2>
 <p class="listing-description">Experimento de magnetoóptica en el laboratorio de spintrónica UC, con mediciones, automatización en LabVIEW e informe original.</p>
@@ -412,7 +436,7 @@ ul.task-list li input[type="checkbox"] {
 
 </article>
 
-<article class="project-entry" data-index="7" data-categories="R2VzdGklQzMlQjNuJTIwZGUlMjBwcm9jZXNvcw==" data-listing-file-modified-sort="1797647442000" data-listing-reading-time-sort="1" data-listing-word-count-sort="57">
+<article class="project-entry" data-index="6" data-categories="R2VzdGklQzMlQjNuJTIwZGUlMjBwcm9jZXNvcw==" data-listing-file-modified-sort="1797688466593" data-listing-reading-time-sort="1" data-listing-word-count-sort="23">
 <div class="project-entry-copy">
 <h2 class="listing-title no-anchor"><a class="no-external" href="../projects/procesos-urbanismo/index.html">Mejora de procesos de urbanismo municipal</a></h2>
 <p class="listing-description">Participación en un proyecto orientado a mejorar la resolución de trámites de urbanismo en una Dirección de Obras Municipales.</p>
@@ -427,7 +451,7 @@ ul.task-list li input[type="checkbox"] {
 
 </article>
 
-<article class="project-entry" data-index="8" data-categories="T3B0aW1pemFjaSVDMyVCM24lMjBhcGxpY2FkYQ==" data-listing-file-modified-sort="1797647442000" data-listing-reading-time-sort="1" data-listing-word-count-sort="77">
+<article class="project-entry" data-index="7" data-categories="T3B0aW1pemFjaSVDMyVCM24lMjBhcGxpY2FkYQ==" data-listing-file-modified-sort="1797688466594" data-listing-reading-time-sort="1" data-listing-word-count-sort="46">
 <div class="project-entry-copy">
 <h2 class="listing-title no-anchor"><a class="no-external" href="../projects/voluminosos-pudahuel/index.html">Modelación para retiro de voluminosos en Pudahuel</a></h2>
 <p class="listing-description">Propuesta de modelación lineal para evaluar alternativas de mejora del retiro municipal de residuos voluminosos.</p>

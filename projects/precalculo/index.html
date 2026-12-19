@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-dark-85a3acc908edc3a11a86c47ee3a95dc2.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-00cf421961fd135418b923105ea56568.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
+<link href="../../site_libs/bootstrap/bootstrap-f2d362eb3de9313daeea66cd53edd099.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -65,14 +65,14 @@ ul.task-list li input[type="checkbox"] {
   "language": {
     "search-no-results-text": "No se han encontrado resultados",
     "search-matching-documents-text": "documentos encontrados",
-    "search-copy-link-title": "Copiar el enlace en la búsqueda",
+    "search-copy-link-title": "Copiar enlace de la búsqueda",
     "search-hide-matches-text": "Ocultar resultados adicionales",
     "search-more-match-text": "resultado adicional en este documento",
     "search-more-matches-text": "resultados adicionales en este documento",
-    "search-clear-button-title": "Borrar",
+    "search-clear-button-title": "Borrar búsqueda",
     "search-text-placeholder": "",
     "search-detached-cancel-button-title": "Cancelar",
-    "search-submit-button-title": "Enviar",
+    "search-submit-button-title": "Buscar",
     "search-label": "Buscar"
   }
 }</script>
@@ -156,6 +156,49 @@ ul.task-list li input[type="checkbox"] {
   });
 })();
 </script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const menuButton = document.querySelector(".navbar-toggler");
+  menuButton?.removeAttribute("role");
+  document.querySelector("#quarto-header")?.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && menuButton?.getAttribute("aria-expanded") === "true") {
+      menuButton.click();
+      menuButton.focus();
+    }
+  });
+
+  const search = document.querySelector("#quarto-search");
+  if (!search) return;
+  const label = search.title;
+
+  function labelSearch() {
+    search.querySelector(".aa-Autocomplete")?.setAttribute("aria-label", label);
+    const trigger = search.querySelector(".aa-DetachedSearchButton");
+    if (trigger) {
+      trigger.title = label;
+      trigger.setAttribute("aria-label", label);
+    }
+    const overlay = document.querySelector(".aa-DetachedOverlay");
+    if (!overlay) return;
+    overlay.querySelector(".aa-Input")?.setAttribute("aria-label", label);
+    // The autocomplete manages focus on the options and follows the URL on Enter.
+    for (const link of overlay.querySelectorAll(".aa-Item[role='option'] a[href]")) {
+      link.tabIndex = -1;
+    }
+  }
+
+  const searchObserver = new MutationObserver(labelSearch);
+  searchObserver.observe(search, { childList: true, subtree: true });
+  const overlayObserver = new MutationObserver(labelSearch);
+  new MutationObserver(() => {
+    const overlay = document.querySelector(".aa-DetachedOverlay");
+    overlayObserver.disconnect();
+    if (overlay) overlayObserver.observe(overlay, { childList: true, subtree: true });
+    labelSearch();
+  }).observe(document.body, { childList: true });
+  labelSearch();
+});
+</script>
 
 
 <meta property="og:title" content="Precálculo interactivo – Nicolás Ulloa Gatica">
@@ -182,7 +225,7 @@ ul.task-list li input[type="checkbox"] {
     </a>
   </div>
             <div id="quarto-search" class="" title="Buscar"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Navegación de palanca" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Mostrar u ocultar el menú" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
