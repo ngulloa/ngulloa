@@ -47,7 +47,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-85a3acc908edc3a11a86c47ee3a95dc2.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-00cf421961fd135418b923105ea56568.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-f2d362eb3de9313daeea66cd53edd099.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -64,14 +64,14 @@ ul.task-list li input[type="checkbox"] {
   "language": {
     "search-no-results-text": "No se han encontrado resultados",
     "search-matching-documents-text": "documentos encontrados",
-    "search-copy-link-title": "Copiar el enlace en la búsqueda",
+    "search-copy-link-title": "Copiar enlace de la búsqueda",
     "search-hide-matches-text": "Ocultar resultados adicionales",
     "search-more-match-text": "resultado adicional en este documento",
     "search-more-matches-text": "resultados adicionales en este documento",
-    "search-clear-button-title": "Borrar",
+    "search-clear-button-title": "Borrar búsqueda",
     "search-text-placeholder": "",
     "search-detached-cancel-button-title": "Cancelar",
-    "search-submit-button-title": "Enviar",
+    "search-submit-button-title": "Buscar",
     "search-label": "Buscar"
   }
 }</script>
@@ -155,6 +155,49 @@ ul.task-list li input[type="checkbox"] {
   });
 })();
 </script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const menuButton = document.querySelector(".navbar-toggler");
+  menuButton?.removeAttribute("role");
+  document.querySelector("#quarto-header")?.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && menuButton?.getAttribute("aria-expanded") === "true") {
+      menuButton.click();
+      menuButton.focus();
+    }
+  });
+
+  const search = document.querySelector("#quarto-search");
+  if (!search) return;
+  const label = search.title;
+
+  function labelSearch() {
+    search.querySelector(".aa-Autocomplete")?.setAttribute("aria-label", label);
+    const trigger = search.querySelector(".aa-DetachedSearchButton");
+    if (trigger) {
+      trigger.title = label;
+      trigger.setAttribute("aria-label", label);
+    }
+    const overlay = document.querySelector(".aa-DetachedOverlay");
+    if (!overlay) return;
+    overlay.querySelector(".aa-Input")?.setAttribute("aria-label", label);
+    // The autocomplete manages focus on the options and follows the URL on Enter.
+    for (const link of overlay.querySelectorAll(".aa-Item[role='option'] a[href]")) {
+      link.tabIndex = -1;
+    }
+  }
+
+  const searchObserver = new MutationObserver(labelSearch);
+  searchObserver.observe(search, { childList: true, subtree: true });
+  const overlayObserver = new MutationObserver(labelSearch);
+  new MutationObserver(() => {
+    const overlay = document.querySelector(".aa-DetachedOverlay");
+    overlayObserver.disconnect();
+    if (overlay) overlayObserver.observe(overlay, { childList: true, subtree: true });
+    labelSearch();
+  }).observe(document.body, { childList: true });
+  labelSearch();
+});
+</script>
 
 
 <meta property="og:title" content="Portafolio">
@@ -181,7 +224,7 @@ ul.task-list li input[type="checkbox"] {
     </a>
   </div>
             <div id="quarto-search" class="" title="Buscar"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Navegación de palanca" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Mostrar u ocultar el menú" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -236,8 +279,8 @@ ul.task-list li input[type="checkbox"] {
 
   <header class="home-intro quarto-title-block">
     <h1>Software, automatización y visión por computador</h1>
-    <p class="home-lead">Estudio Ingeniería en la Pontificia Universidad Católica de Chile, con Major en Física y Minor en Tecnologías de la Información. Me interesa cómo traducir procesos universitarios en software y cómo medir lo que aparece en una fotografía submarina.</p>
-    <p class="home-goal">Mi meta es titularme en Ingeniería Civil en Computación.</p>
+    <p class="home-lead">Estudio Ingeniería en la Pontificia Universidad Católica de Chile, con Major en Física y Minor en Tecnologías de la Información, orientado al título de Ingeniería Civil en Computación. Me interesa el desarrollo de software, la inteligencia artificial y la aplicación de métodos computacionales a problemas científicos y tecnológicos.</p>
+    <p class="home-bio">He colaborado en proyectos de investigación interdisciplinaria, automatización de experimentos, visión por computador, desarrollo web y análisis de procesos.</p>
     <div class="home-actions">
       <a class="button-link button-link--primary" href="#proyectos-destacados">Ver proyectos</a>
       <a class="button-link" href="contacto.html">Contactarme</a>
@@ -245,8 +288,7 @@ ul.task-list li input[type="checkbox"] {
     <div class="now">
       <h2>Actualmente</h2>
       <ul>
-        <li><a href="projects/carga-academica/index.html">Diseño un flujo de asignación de carga académica.</a></li>
-        <li><a href="projects/ccr/index.html">Comparo modelos para reconocer CCR en fotografías submarinas.</a></li>
+        <li><a href="projects/ccr/index.html">Desarrollo y evalúo modelos de visión por computador para reconocer organismos bentónicos en fotografías submarinas y estimar su cobertura.</a></li>
       </ul>
     </div>
   </header>
@@ -258,14 +300,6 @@ ul.task-list li input[type="checkbox"] {
         <a class="text-link" href="projects/index.html">Ver catálogo completo</a>
       </div>
       <div class="featured-list">
-        <article class="featured-project">
-          <img src="assets/proyectos/carga-academica/flujo.svg" width="560" height="315" loading="lazy" alt="Flujo con tres pasos: propuesta, revisión y acuerdo.">
-          <div class="featured-project-copy">
-            <p class="project-status">Diseño en curso</p>
-            <h3><a href="projects/carga-academica/index.html">Asignación de carga académica</a></h3>
-            <p>Dirijo un proyecto para automatizar la asignación de carga académica en una unidad universitaria. Levanto requisitos, modelo el proceso y coordino las decisiones de diseño con usuarios y con el ingeniero de software a cargo de la implementación.</p>
-          </div>
-        </article>
         <article class="featured-project">
           <img src="assets/proyectos/ccr/cuadricula.svg" width="560" height="315" loading="lazy" alt="Ejemplo sintético: clasificar un recorte de la cuadrícula y estimar la superficie coloreada dentro de él.">
           <div class="featured-project-copy">
@@ -282,9 +316,17 @@ ul.task-list li input[type="checkbox"] {
             <p>Participé en el desarrollo del sitio web del Laboratorio de Lenguaje, Interacción y Fenomenología de la UC. El sitio reúne información del equipo, sus proyectos y publicaciones.</p>
           </div>
         </article>
+        <article class="featured-project">
+          <img src="assets/proyectos/metodos-numericos/prufer-mapa-te.svg" loading="lazy" alt="Gráfico del mapa T(E) de Prüfer para un potencial nulo.">
+          <div class="featured-project-copy">
+            <p class="project-status">Computación científica</p>
+            <h3><a href="projects/metodos-numericos-qm/index.html">Métodos numéricos para mecánica cuántica</a></h3>
+            <p>Desarrollé guías e implementaciones en Python de los métodos de Prüfer y Shooting para aproximar valores propios de la ecuación de Schrödinger en intervalos finitos.</p>
+          </div>
+        </article>
       </div>
     </section>
-
+    
     <section class="home-related" aria-label="Trayectoria y docencia">
       <div><h2>Trayectoria</h2><p>Formación en ingeniería y colaboraciones en software, investigación y gestión de procesos.</p><a href="trayectoria.html">Conocer mi trayectoria</a></div>
       <div><h2>Docencia y recursos</h2><p>Material universitario de matemática, física y programación.</p><a href="teaching/index.html">Explorar recursos educativos</a></div>

@@ -24,7 +24,7 @@ div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
   width: 0.8em;
-  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
 .display.math{display: block; text-align: center; margin: 0.5rem auto;}
@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-dark-85a3acc908edc3a11a86c47ee3a95dc2.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-00cf421961fd135418b923105ea56568.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
+<link href="../../site_libs/bootstrap/bootstrap-f2d362eb3de9313daeea66cd53edd099.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -65,14 +65,14 @@ ul.task-list li input[type="checkbox"] {
   "language": {
     "search-no-results-text": "No se han encontrado resultados",
     "search-matching-documents-text": "documentos encontrados",
-    "search-copy-link-title": "Copiar el enlace en la búsqueda",
+    "search-copy-link-title": "Copiar enlace de la búsqueda",
     "search-hide-matches-text": "Ocultar resultados adicionales",
     "search-more-match-text": "resultado adicional en este documento",
     "search-more-matches-text": "resultados adicionales en este documento",
-    "search-clear-button-title": "Borrar",
+    "search-clear-button-title": "Borrar búsqueda",
     "search-text-placeholder": "",
     "search-detached-cancel-button-title": "Cancelar",
-    "search-submit-button-title": "Enviar",
+    "search-submit-button-title": "Buscar",
     "search-label": "Buscar"
   }
 }</script>
@@ -156,6 +156,49 @@ ul.task-list li input[type="checkbox"] {
   });
 })();
 </script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const menuButton = document.querySelector(".navbar-toggler");
+  menuButton?.removeAttribute("role");
+  document.querySelector("#quarto-header")?.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && menuButton?.getAttribute("aria-expanded") === "true") {
+      menuButton.click();
+      menuButton.focus();
+    }
+  });
+
+  const search = document.querySelector("#quarto-search");
+  if (!search) return;
+  const label = search.title;
+
+  function labelSearch() {
+    search.querySelector(".aa-Autocomplete")?.setAttribute("aria-label", label);
+    const trigger = search.querySelector(".aa-DetachedSearchButton");
+    if (trigger) {
+      trigger.title = label;
+      trigger.setAttribute("aria-label", label);
+    }
+    const overlay = document.querySelector(".aa-DetachedOverlay");
+    if (!overlay) return;
+    overlay.querySelector(".aa-Input")?.setAttribute("aria-label", label);
+    // The autocomplete manages focus on the options and follows the URL on Enter.
+    for (const link of overlay.querySelectorAll(".aa-Item[role='option'] a[href]")) {
+      link.tabIndex = -1;
+    }
+  }
+
+  const searchObserver = new MutationObserver(labelSearch);
+  searchObserver.observe(search, { childList: true, subtree: true });
+  const overlayObserver = new MutationObserver(labelSearch);
+  new MutationObserver(() => {
+    const overlay = document.querySelector(".aa-DetachedOverlay");
+    overlayObserver.disconnect();
+    if (overlay) overlayObserver.observe(overlay, { childList: true, subtree: true });
+    labelSearch();
+  }).observe(document.body, { childList: true });
+  labelSearch();
+});
+</script>
 
 
 <meta property="og:title" content="Reconocimiento de alga crustosa coralina rosada (CCR) – Nicolás Ulloa Gatica">
@@ -182,31 +225,31 @@ ul.task-list li input[type="checkbox"] {
     </a>
   </div>
             <div id="quarto-search" class="" title="Buscar"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Navegación de palanca" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Mostrar u ocultar el menú" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
-    <a class="nav-link" href="../../index.html">
+    <a class="nav-link" href="../../index.html"> 
 <span class="menu-text">Inicio</span></a>
-  </li>
+  </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../../projects/index.html">
+    <a class="nav-link" href="../../projects/index.html"> 
 <span class="menu-text">Proyectos</span></a>
-  </li>
+  </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../../trayectoria.html">
+    <a class="nav-link" href="../../trayectoria.html"> 
 <span class="menu-text">Trayectoria</span></a>
-  </li>
+  </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../../teaching/index.html">
+    <a class="nav-link" href="../../teaching/index.html"> 
 <span class="menu-text">Docencia y recursos</span></a>
-  </li>
+  </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../../contacto.html">
+    <a class="nav-link" href="../../contacto.html"> 
 <span class="menu-text">Contacto</span></a>
-  </li>
+  </li>  
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
@@ -218,7 +261,7 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-
+    
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
@@ -240,11 +283,11 @@ ul.task-list li input[type="checkbox"] {
 
 <div class="quarto-title-meta">
 
-
-
-
+    
+  
+    
   </div>
-
+  
 
 
 </header>
@@ -287,7 +330,7 @@ ul.task-list li input[type="checkbox"] {
     anchorJS.add('.anchored');
     const isCodeAnnotation = (el) => {
       for (const clz of el.classList) {
-        if (clz.startsWith('code-annotation-')) {
+        if (clz.startsWith('code-annotation-')) {                     
           return true;
         }
       }
@@ -307,11 +350,11 @@ ul.task-list li input[type="checkbox"] {
         button.setAttribute("data-bs-toggle", "tooltip");
         button.setAttribute("data-bs-placement", "left");
         button.setAttribute("data-bs-title", "Copiado");
-        tooltip = new bootstrap.Tooltip(button,
-          { trigger: "manual",
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
             customClass: "code-copy-button-tooltip",
             offset: [0, -8]});
-        tooltip.show();
+        tooltip.show();    
       }
       setTimeout(function() {
         if (tooltip) {
@@ -388,7 +431,7 @@ ul.task-list li input[type="checkbox"] {
       if (onUntriggerFn) {
         config.onUntrigger = onUntriggerFn;
       }
-      window.tippy(el, config);
+      window.tippy(el, config); 
     }
     const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
     for (var i=0; i<noterefs.length; i++) {
@@ -463,7 +506,7 @@ ul.task-list li input[type="checkbox"] {
       tippyHover(xref, undefined, function(instance) {
         instance.disable();
         let url = xref.getAttribute('href');
-        let hash = undefined;
+        let hash = undefined; 
         if (url.startsWith('#')) {
           hash = url;
         } else {
@@ -491,7 +534,7 @@ ul.task-list li input[type="checkbox"] {
               if (note !== null) {
                 const html = processXRef(id, note);
                 instance.setContent(html);
-              }
+              } 
             }).finally(() => {
               instance.enable();
               instance.show();
@@ -515,7 +558,7 @@ ul.task-list li input[type="checkbox"] {
               }
               const html = processXRef(null, note);
               instance.setContent(html);
-            }
+            } 
           }).finally(() => {
             instance.enable();
             instance.show();
@@ -555,7 +598,7 @@ ul.task-list li input[type="checkbox"] {
               height = bottom - top;
             }
             if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it
+              // cook up a div (if necessary) and position it 
               let div = window.document.getElementById("code-annotation-line-highlight");
               if (div === null) {
                 div = window.document.createElement("div");
@@ -685,14 +728,14 @@ ul.task-list li input[type="checkbox"] {
     <a class="nav-link" href="../../trayectoria.html">
 <p>Trayectoria</p>
 </a>
-  </li>
+  </li>  
     <li class="nav-item">
     <a class="nav-link" href="../../contacto.html">
 <p>Contacto</p>
 </a>
-  </li>
+  </li>  
 </ul>
-    </div>
+    </div>   
     <div class="nav-footer-center">
       &nbsp;
     </div>

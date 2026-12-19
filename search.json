@@ -18,7 +18,7 @@
     "href": "trayectoria.html#investigación-y-colaboraciones",
     "title": "Trayectoria",
     "section": "Investigación y colaboraciones",
-    "text": "Investigación y colaboraciones\n\nLaboratorio de Lenguaje, Interacción y Fenomenología, UC\nA octubre de 2026, cuento con tres años de colaboración como asistente técnico y programador en el Laboratorio de Lenguaje, Interacción y Fenomenología de la Pontificia Universidad Católica de Chile. Trabajé con equipos interdisciplinarios y participé en el desarrollo de su sitio institucional.\n\n\nInvestigación aplicada\nComparo modelos de visión por computador sobre recortes anotados para estudiar la cobertura de CCR. También he trabajado en reconocimiento de imágenes térmicas con YOLOv5 y participé en un proyecto semestral sobre el efecto Kerr.\n\n\nSoftware y gestión de procesos\nUso Python para programación científica y análisis. El repositorio de métodos numéricos reúne mis implementaciones de Prüfer y Shooting. Desarrollo software para gestión de procesos y sitios en WordPress.\nEn gestión, dirijo el diseño del flujo de asignación de carga académica. También he participado en proyectos de procesos de urbanismo municipal y retiro de voluminosos en Pudahuel."
+    "text": "Investigación y colaboraciones\n\nLaboratorio de Lenguaje, Interacción y Fenomenología, UC\nA octubre de 2026, cuento con tres años de colaboración como asistente técnico y programador en el Laboratorio de Lenguaje, Interacción y Fenomenología de la Pontificia Universidad Católica de Chile. Trabajé con equipos interdisciplinarios y participé en el desarrollo de su sitio institucional.\n\n\nInvestigación aplicada\nComparo modelos de visión por computador sobre recortes anotados para estudiar la cobertura de CCR. También trabajé en reconocimiento de imágenes térmicas con YOLOv5 y en un proyecto semestral sobre el efecto Kerr.\n\n\nSoftware y gestión de procesos\nUso Python para programación científica y análisis. El repositorio de métodos numéricos reúne mis implementaciones de Prüfer y Shooting. También desarrollo sitios en WordPress.\nMis competencias incluyen gestión y automatización de procesos, análisis de requerimientos y desarrollo de software. He participado en proyectos de procesos de urbanismo municipal y retiro de voluminosos en Pudahuel."
   },
   {
     "objectID": "trayectoria.html#participación-estudiantil",
@@ -165,21 +165,21 @@
     "href": "projects/lif-web/index.html",
     "title": "Sitio institucional del LIF",
     "section": "",
-    "text": "Participé en el desarrollo del sitio web institucional del Laboratorio de Lenguaje, Interacción y Fenomenología de la Pontificia Universidad Católica de Chile. El sitio reúne información sobre el laboratorio, su equipo y su actividad académica, y ofrece un punto de acceso a sus proyectos, publicaciones y contacto."
+    "text": "El sitio reúne información sobre el equipo y la actividad académica del laboratorio. Facilita el acceso a sus proyectos, publicaciones y datos de contacto."
   },
   {
     "objectID": "projects/lif-web/index.html#contexto-y-objetivo",
     "href": "projects/lif-web/index.html#contexto-y-objetivo",
     "title": "Sitio institucional del LIF",
-    "section": "Contexto y objetivo",
-    "text": "Contexto y objetivo\nLaboratorio de Lenguaje, Interacción y Fenomenología, Pontificia Universidad Católica de Chile.\nReunir y hacer accesible la información institucional y la actividad académica del laboratorio."
+    "section": "",
+    "text": "El sitio reúne información sobre el equipo y la actividad académica del laboratorio. Facilita el acceso a sus proyectos, publicaciones y datos de contacto."
   },
   {
     "objectID": "projects/lif-web/index.html#mi-aporte",
     "href": "projects/lif-web/index.html#mi-aporte",
     "title": "Sitio institucional del LIF",
     "section": "Mi aporte",
-    "text": "Mi aporte\nParticipación en el desarrollo del sitio institucional."
+    "text": "Mi aporte\nParticipé en el desarrollo del sitio institucional."
   },
   {
     "objectID": "projects/lif-web/index.html#herramientas",
@@ -214,56 +214,21 @@
     "href": "projects/index.html",
     "title": "Proyectos",
     "section": "",
-    "text": "Una selección de proyectos que conectan programación, física, educación y gestión de procesos. Cada ficha presenta su contexto, mi participación y los materiales disponibles.\n\n\n\n\n\n\n\n\n\nAsignación de carga académica\nDiseño en curso de un flujo para automatizar la asignación de carga académica en una unidad universitaria.\n\n\n\nSoftware\n\nGestión de procesos\n\n\n\n\n\n\n\n\n\n\n\nReconocimiento de alga crustosa coralina rosada (CCR)\nComparación de modelos de visión por computador en fotografías submarinas para estudiar cómo estimar la cobertura de CCR.\n\n\n\nVisión por computador\n\nInvestigación aplicada\n\n\n\n\n\n\n\n\n\n\n\nSitio institucional del LIF\nDesarrollo del sitio institucional del Laboratorio de Lenguaje, Interacción y Fenomenología de la UC.\n\n\n\nDesarrollo web\n\n\n\n\n\n\n\n\n\n\n\nMétodos numéricos para mecánica cuántica\nGuías e implementaciones en Python de Prüfer y Shooting para aproximar valores propios en intervalos finitos.\n\n\n\nComputación científica\n\nEducación\n\n\n\n\n\n\n\n\n\n\n\nPrecálculo interactivo\nCompendio de precálculo con explicaciones, ejercicios y visualizaciones interactivas.\n\n\n\nDesarrollo web\n\nEducación\n\n\n\n\n\n\n\n\n\n\n\nVisión por computación en imágenes térmicas\nColaboración interdisciplinaria para apoyar el reconocimiento y etiquetado de regiones faciales con YOLOv5.\n\n\n\nInvestigación aplicada\n\nInteligencia artificial\n\n\n\n\n\n\n\n\n\nDemostración del efecto magnetoóptico Kerr\nExperimento de magnetoóptica en el laboratorio de spintrónica UC, con mediciones, automatización en LabVIEW e informe original.\n\n\n\nFísica experimental\n\n\n\n\n\n\n\n\n\n\n\nMejora de procesos de urbanismo municipal\nParticipación en un proyecto orientado a mejorar la resolución de trámites de urbanismo en una Dirección de Obras Municipales.\n\n\n\nGestión de procesos\n\n\n\n\n\n\n\n\n\nModelación para retiro de voluminosos en Pudahuel\nPropuesta de modelación lineal para evaluar alternativas de mejora del retiro municipal de residuos voluminosos.\n\n\n\nOptimización aplicada\n\n\n\n\n\n\n\n\nNo hay resultados"
-  },
-  {
-    "objectID": "projects/carga-academica/index.html",
-    "href": "projects/carga-academica/index.html",
-    "title": "Asignación de carga académica",
-    "section": "",
-    "text": "Una unidad universitaria necesita coordinar propuestas de carga académica, revisarlas y registrar los acuerdos. El proyecto busca que los pasos, responsables y cambios puedan seguirse desde un mismo flujo."
-  },
-  {
-    "objectID": "projects/carga-academica/index.html#problema",
-    "href": "projects/carga-academica/index.html#problema",
-    "title": "Asignación de carga académica",
-    "section": "",
-    "text": "Una unidad universitaria necesita coordinar propuestas de carga académica, revisarlas y registrar los acuerdos. El proyecto busca que los pasos, responsables y cambios puedan seguirse desde un mismo flujo."
-  },
-  {
-    "objectID": "projects/carga-academica/index.html#mi-aporte",
-    "href": "projects/carga-academica/index.html#mi-aporte",
-    "title": "Asignación de carga académica",
-    "section": "Mi aporte",
-    "text": "Mi aporte\nDirijo un proyecto para automatizar la asignación de carga académica en una unidad universitaria. Levanto requisitos, modelo el proceso y coordino las decisiones de diseño con usuarios y con el ingeniero de software a cargo de la implementación.\nEn el modelo separo una propuesta preliminar del acuerdo y distingo una corrección durante la revisión de un cambio posterior a la aprobación."
-  },
-  {
-    "objectID": "projects/carga-academica/index.html#flujo-y-validación",
-    "href": "projects/carga-academica/index.html#flujo-y-validación",
-    "title": "Asignación de carga académica",
-    "section": "Flujo y validación",
-    "text": "Flujo y validación\n\n\n\nFlujo genérico de asignación de carga académica\n\n\nEjemplos hipotéticos para revisar el diseño con usuarios:\n\nDatos incompletos. Una propuesta sin un dato necesario vuelve a quien la preparó y queda pendiente de revisión hasta que se complete.\nCambio posterior a la aprobación. El acuerdo aprobado se conserva como referencia y el ajuste se presenta como una nueva propuesta para revisión."
-  },
-  {
-    "objectID": "projects/carga-academica/index.html#estado-y-límites",
-    "href": "projects/carga-academica/index.html#estado-y-límites",
-    "title": "Asignación de carga académica",
-    "section": "Estado y límites",
-    "text": "Estado y límites\nEl diseño está en curso. El diagrama y los ejemplos muestran el método de trabajo. La implementación y su efecto sobre el proceso todavía están por validar."
-  },
-  {
-    "objectID": "contacto.html",
-    "href": "contacto.html",
-    "title": "Contacto",
-    "section": "",
-    "text": "Puedes escribirme para conversar sobre proyectos de software, análisis de procesos, investigación aplicada o clases de apoyo universitario. Mi trabajo público está disponible en GitHub.\nCorreongulloa@uc.clGitHub@ngulloaWhatsApp+56 9 7413 6418"
+    "text": "Una selección de proyectos que conectan programación, física, educación y gestión de procesos. Cada ficha presenta su contexto, mi participación y los materiales disponibles.\n\n\n\n\n\n\n\n\n\nReconocimiento de alga crustosa coralina rosada (CCR)\nComparación de modelos de visión por computador en fotografías submarinas para estudiar cómo estimar la cobertura de CCR.\n\n\n\nVisión por computador\n\nInvestigación aplicada\n\n\n\n\n\n\n\n\n\n\n\nSitio institucional del LIF\nDesarrollo del sitio institucional del Laboratorio de Lenguaje, Interacción y Fenomenología de la UC.\n\n\n\nDesarrollo web\n\n\n\n\n\n\n\n\n\n\n\nMétodos numéricos para mecánica cuántica\nGuías e implementaciones en Python de Prüfer y Shooting para aproximar valores propios en intervalos finitos.\n\n\n\nComputación científica\n\nEducación\n\n\n\n\n\n\n\n\n\n\n\nPrecálculo interactivo\nCompendio de precálculo con explicaciones, ejercicios y visualizaciones interactivas.\n\n\n\nDesarrollo web\n\nEducación\n\n\n\n\n\n\n\n\n\n\n\nVisión por computación en imágenes térmicas\nColaboración interdisciplinaria para apoyar el reconocimiento y etiquetado de regiones faciales con YOLOv5.\n\n\n\nInvestigación aplicada\n\nInteligencia artificial\n\n\n\n\n\n\n\n\n\nDemostración del efecto magnetoóptico Kerr\nExperimento de magnetoóptica en el laboratorio de spintrónica UC, con mediciones, automatización en LabVIEW e informe original.\n\n\n\nFísica experimental\n\n\n\n\n\n\n\n\n\n\n\nMejora de procesos de urbanismo municipal\nParticipación en un proyecto orientado a mejorar la resolución de trámites de urbanismo en una Dirección de Obras Municipales.\n\n\n\nGestión de procesos\n\n\n\n\n\n\n\n\n\nModelación para retiro de voluminosos en Pudahuel\nPropuesta de modelación lineal para evaluar alternativas de mejora del retiro municipal de residuos voluminosos.\n\n\n\nOptimización aplicada\n\n\n\n\n\n\n\n\nNo hay resultados"
   },
   {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Software, automatización y visión por computador",
     "section": "",
-    "text": "Nicolás Ulloa Gatica\n        Estudiante de Ingeniería UC\n      \n    \n    Correongulloa@uc.clGitHub@ngulloa\n  \n\n  \n    Software, automatización y visión por computador\n    Estudio Ingeniería en la Pontificia Universidad Católica de Chile, con Major en Física y Minor en Tecnologías de la Información. Me interesa cómo traducir procesos universitarios en software y cómo medir lo que aparece en una fotografía submarina.\n    Mi meta es titularme en Ingeniería Civil en Computación.\n    \n      Ver proyectos\n      Contactarme\n    \n    \n      Actualmente\n      \n        Diseño un flujo de asignación de carga académica.\n        Comparo modelos para reconocer CCR en fotografías submarinas.\n      \n    \n  \n\n  \n    \n      \n        Proyectos destacados\n        Ver catálogo completo\n      \n      \n        \n          \n          \n            Diseño en curso\n            Asignación de carga académica\n            Dirijo un proyecto para automatizar la asignación de carga académica en una unidad universitaria. Levanto requisitos, modelo el proceso y coordino las decisiones de diseño con usuarios y con el ingeniero de software a cargo de la implementación.\n          \n        \n        \n          \n          \n            Investigación en curso\n            Reconocimiento de alga crustosa coralina rosada (CCR)\n            Comparo modelos de visión por computador para identificar CCR en fotografías submarinas. El objetivo es estimar qué porcentaje del fondo cubre el alga.\n          \n        \n        \n          \n          \n            Sitio publicado\n            Sitio institucional del LIF\n            Participé en el desarrollo del sitio web del Laboratorio de Lenguaje, Interacción y Fenomenología de la UC. El sitio reúne información del equipo, sus proyectos y publicaciones.\n          \n        \n      \n    \n    \n    \n      TrayectoriaFormación en ingeniería y colaboraciones en software, investigación y gestión de procesos.Conocer mi trayectoria\n      Docencia y recursosMaterial universitario de matemática, física y programación.Explorar recursos educativos\n    \n  \n\n  \n  Lenguajes y herramientas\n  Autodiagnóstico de habilidades\n  Python\n7/107 de 10\nSQL\n5/105 de 10\nC\n3/103 de 10\nKotlin\n3/103 de 10\nR\n4/104 de 10\nWordPress\n6/106 de 10\nPHP\n5/105 de 10\nGitHub\n4/104 de 10\nFusion360\n5/105 de 10\nOdoo\n4/104 de 10\nGit\n3/103 de 10\nCSS\n4/104 de 10\nHTML\n5/105 de 10\n   Inglés B2\n\n\n  \n    Contacto\n    Puedes escribirme sobre proyectos de software, análisis de procesos o investigación aplicada.\n    Correongulloa@uc.clGitHub@ngulloa"
+    "text": "Nicolás Ulloa Gatica\n        Estudiante de Ingeniería UC\n      \n    \n    Correongulloa@uc.clGitHub@ngulloa\n  \n\n  \n    Software, automatización y visión por computador\n    Estudio Ingeniería en la Pontificia Universidad Católica de Chile, con Major en Física y Minor en Tecnologías de la Información, orientado al título de Ingeniería Civil en Computación. Me interesa el desarrollo de software, la inteligencia artificial y la aplicación de métodos computacionales a problemas científicos y tecnológicos.\n    He colaborado en proyectos de investigación interdisciplinaria, automatización de experimentos, visión por computador, desarrollo web y análisis de procesos.\n    \n      Ver proyectos\n      Contactarme\n    \n    \n      Actualmente\n      \n        Desarrollo y evalúo modelos de visión por computador para reconocer organismos bentónicos en fotografías submarinas y estimar su cobertura.\n      \n    \n  \n\n  \n    \n      \n        Proyectos destacados\n        Ver catálogo completo\n      \n      \n        \n          \n          \n            Investigación en curso\n            Reconocimiento de alga crustosa coralina rosada (CCR)\n            Comparo modelos de visión por computador para identificar CCR en fotografías submarinas. El objetivo es estimar qué porcentaje del fondo cubre el alga.\n          \n        \n        \n          \n          \n            Sitio publicado\n            Sitio institucional del LIF\n            Participé en el desarrollo del sitio web del Laboratorio de Lenguaje, Interacción y Fenomenología de la UC. El sitio reúne información del equipo, sus proyectos y publicaciones.\n          \n        \n        \n          \n          \n            Computación científica\n            Métodos numéricos para mecánica cuántica\n            Desarrollé guías e implementaciones en Python de los métodos de Prüfer y Shooting para aproximar valores propios de la ecuación de Schrödinger en intervalos finitos.\n          \n        \n      \n    \n    \n    \n      TrayectoriaFormación en ingeniería y colaboraciones en software, investigación y gestión de procesos.Conocer mi trayectoria\n      Docencia y recursosMaterial universitario de matemática, física y programación.Explorar recursos educativos\n    \n  \n\n  \n  Lenguajes y herramientas\n  Autodiagnóstico de habilidades\n  Python\n7/107 de 10\nSQL\n5/105 de 10\nC\n3/103 de 10\nKotlin\n3/103 de 10\nR\n4/104 de 10\nWordPress\n6/106 de 10\nPHP\n5/105 de 10\nGitHub\n4/104 de 10\nFusion360\n5/105 de 10\nOdoo\n4/104 de 10\nGit\n3/103 de 10\nCSS\n4/104 de 10\nHTML\n5/105 de 10\n   Inglés B2\n\n\n  \n    Contacto\n    Puedes escribirme sobre proyectos de software, análisis de procesos o investigación aplicada.\n    Correongulloa@uc.clGitHub@ngulloa"
+  },
+  {
+    "objectID": "contacto.html",
+    "href": "contacto.html",
+    "title": "Contacto",
+    "section": "",
+    "text": "También puedes escribirme por clases de apoyo universitario o explorar mi trabajo público en GitHub.\nCorreongulloa@uc.clGitHub@ngulloaWhatsApp+56 9 7413 6418"
   },
   {
     "objectID": "projects/ccr/index.html",
@@ -347,21 +312,21 @@
     "href": "projects/metodos-numericos-qm/index.html",
     "title": "Métodos numéricos para mecánica cuántica",
     "section": "",
-    "text": "Desarrollé un recurso pedagógico que conecta la explicación matemática de los métodos de Prüfer y Shooting con implementaciones en Python. El proyecto muestra cómo aproximar valores propios de la ecuación de Schrödinger simplificada en un intervalo finito, a partir de un potencial conocido. Fue realizado con la orientación del profesor Rafael Benguria Donoso, quien figura como profesor en las guías del repositorio."
+    "text": "El proyecto muestra cómo aproximar valores propios de la ecuación de Schrödinger simplificada en un intervalo finito, a partir de un potencial conocido. Lo realicé con la orientación del profesor Rafael Benguria Donoso, acreditado en las guías."
   },
   {
     "objectID": "projects/metodos-numericos-qm/index.html#contexto-y-objetivo",
     "href": "projects/metodos-numericos-qm/index.html#contexto-y-objetivo",
     "title": "Métodos numéricos para mecánica cuántica",
-    "section": "Contexto y objetivo",
-    "text": "Contexto y objetivo\nRecurso académico realizado con orientación del profesor Rafael Benguria Donoso. Las guías acreditan a Nicolás Ulloa Gatica como estudiante y a Rafael Benguria Donoso como profesor.\nConectar la explicación matemática con implementaciones para explorar valores propios de una ecuación de Schrödinger simplificada."
+    "section": "",
+    "text": "El proyecto muestra cómo aproximar valores propios de la ecuación de Schrödinger simplificada en un intervalo finito, a partir de un potencial conocido. Lo realicé con la orientación del profesor Rafael Benguria Donoso, acreditado en las guías."
   },
   {
     "objectID": "projects/metodos-numericos-qm/index.html#mi-aporte",
     "href": "projects/metodos-numericos-qm/index.html#mi-aporte",
     "title": "Métodos numéricos para mecánica cuántica",
     "section": "Mi aporte",
-    "text": "Mi aporte\nDesarrollo de guías e implementaciones pedagógicas en Python."
+    "text": "Mi aporte\nRedacté las guías de Prüfer y Shooting e implementé ambos métodos en Python."
   },
   {
     "objectID": "projects/metodos-numericos-qm/index.html#herramientas",
@@ -410,14 +375,14 @@
     "href": "projects/procesos-urbanismo/index.html",
     "title": "Mejora de procesos de urbanismo municipal",
     "section": "",
-    "text": "Participé en un proyecto municipal orientado a mejorar el proceso de resolución de trámites de urbanismo de la Dirección de Obras Municipales, con un enfoque de gestión de procesos."
+    "text": "El proyecto abordó la resolución de trámites de urbanismo desde la gestión de procesos."
   },
   {
     "objectID": "projects/procesos-urbanismo/index.html#contexto-y-objetivo",
     "href": "projects/procesos-urbanismo/index.html#contexto-y-objetivo",
     "title": "Mejora de procesos de urbanismo municipal",
-    "section": "Contexto y objetivo",
-    "text": "Contexto y objetivo\nProyecto municipal en una Dirección de Obras Municipales.\nMejorar el proceso de resolución de trámites de urbanismo mediante gestión de procesos."
+    "section": "",
+    "text": "El proyecto abordó la resolución de trámites de urbanismo desde la gestión de procesos."
   },
   {
     "objectID": "projects/procesos-urbanismo/index.html#mi-aporte",
@@ -431,14 +396,14 @@
     "href": "projects/voluminosos-pudahuel/index.html",
     "title": "Modelación para retiro de voluminosos en Pudahuel",
     "section": "",
-    "text": "Trabajé en un proyecto con la Municipalidad de Pudahuel para diseñar y evaluar alternativas de mejora del retiro de residuos voluminosos. La propuesta abordó la complejidad del proceso mediante modelación lineal y un enfoque de optimización."
+    "text": "El proyecto se realizó con la Municipalidad de Pudahuel. Buscó evaluar distintas formas de organizar el retiro de residuos voluminosos."
   },
   {
     "objectID": "projects/voluminosos-pudahuel/index.html#contexto-y-objetivo",
     "href": "projects/voluminosos-pudahuel/index.html#contexto-y-objetivo",
     "title": "Modelación para retiro de voluminosos en Pudahuel",
-    "section": "Contexto y objetivo",
-    "text": "Contexto y objetivo\nProyecto con la Municipalidad de Pudahuel.\nDiseñar y evaluar alternativas de mejora para el retiro de residuos voluminosos."
+    "section": "",
+    "text": "El proyecto se realizó con la Municipalidad de Pudahuel. Buscó evaluar distintas formas de organizar el retiro de residuos voluminosos."
   },
   {
     "objectID": "projects/voluminosos-pudahuel/index.html#mi-aporte",
@@ -452,7 +417,7 @@
     "href": "projects/voluminosos-pudahuel/index.html#herramientas",
     "title": "Modelación para retiro de voluminosos en Pudahuel",
     "section": "Herramientas",
-    "text": "Herramientas\nModelación lineal, Optimización."
+    "text": "Herramientas\nModelación lineal y optimización."
   },
   {
     "objectID": "projects/voluminosos-pudahuel/index.html#resultado",
