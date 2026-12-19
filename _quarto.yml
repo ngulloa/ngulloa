@@ -10,6 +10,11 @@ project:
     - "teaching/**/*.qmd"
 
 lang: es
+language:
+  toggle-navigation: Mostrar u ocultar el menú
+  search-submit-button-title: Buscar
+  search-clear-button-title: Borrar búsqueda
+  search-copy-link-title: Copiar enlace de la búsqueda
 
 filters:
   - includes/portfolio.lua
@@ -43,7 +48,9 @@ website:
 
 format:
   html:
-    include-in-header: includes/theme.html
+    include-in-header:
+      - includes/theme.html
+      - includes/navigation.html
     html-math-method: plain
     grid:
       body-width: 920px

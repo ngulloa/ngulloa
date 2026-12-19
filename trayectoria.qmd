@@ -16,13 +16,13 @@ A octubre de 2026, cuento con tres años de colaboración como asistente técnic
 
 ### Investigación aplicada
 
-Comparo modelos de visión por computador sobre recortes anotados para estudiar la [cobertura de CCR](projects/ccr/index.qmd). También he trabajado en [reconocimiento de imágenes térmicas con YOLOv5](projects/termografia-yolov5/index.qmd) y participé en un proyecto semestral sobre el [efecto Kerr](projects/kerr/index.qmd).
+Comparo modelos de visión por computador sobre recortes anotados para estudiar la [cobertura de CCR](projects/ccr/index.qmd). También trabajé en [reconocimiento de imágenes térmicas con YOLOv5](projects/termografia-yolov5/index.qmd) y en un proyecto semestral sobre el [efecto Kerr](projects/kerr/index.qmd).
 
 ### Software y gestión de procesos
 
-Uso Python para programación científica y análisis. El [repositorio de métodos numéricos](https://github.com/ngulloa/metodos_numericos_qm) reúne mis implementaciones de Prüfer y Shooting. Desarrollo software para gestión de procesos y sitios en WordPress.
+Uso Python para programación científica y análisis. El [repositorio de métodos numéricos](https://github.com/ngulloa/metodos_numericos_qm) reúne mis implementaciones de Prüfer y Shooting. También desarrollo sitios en WordPress.
 
-En gestión, dirijo el diseño del [flujo de asignación de carga académica](projects/carga-academica/index.qmd). También he participado en proyectos de [procesos de urbanismo municipal](projects/procesos-urbanismo/index.qmd) y [retiro de voluminosos en Pudahuel](projects/voluminosos-pudahuel/index.qmd).
+Mis competencias incluyen gestión y automatización de procesos, análisis de requerimientos y desarrollo de software. He participado en proyectos de [procesos de urbanismo municipal](projects/procesos-urbanismo/index.qmd) y [retiro de voluminosos en Pudahuel](projects/voluminosos-pudahuel/index.qmd).
 
 ## Participación estudiantil
 

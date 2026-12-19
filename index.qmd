@@ -25,8 +25,8 @@ body-classes: home-page
 
   <header class="home-intro quarto-title-block">
     <h1>Software, automatización y visión por computador</h1>
-    <p class="home-lead">Estudio Ingeniería en la Pontificia Universidad Católica de Chile, con Major en Física y Minor en Tecnologías de la Información. Me interesa cómo traducir procesos universitarios en software y cómo medir lo que aparece en una fotografía submarina.</p>
-    <p class="home-goal">Mi meta es titularme en Ingeniería Civil en Computación.</p>
+    <p class="home-lead">Estudio Ingeniería en la Pontificia Universidad Católica de Chile, con Major en Física y Minor en Tecnologías de la Información, orientado al título de Ingeniería Civil en Computación. Me interesa el desarrollo de software, la inteligencia artificial y la aplicación de métodos computacionales a problemas científicos y tecnológicos.</p>
+    <p class="home-bio">He colaborado en proyectos de investigación interdisciplinaria, automatización de experimentos, visión por computador, desarrollo web y análisis de procesos.</p>
     <div class="home-actions">
       <a class="button-link button-link--primary" href="#proyectos-destacados">Ver proyectos</a>
       <a class="button-link" href="contacto.html">Contactarme</a>
@@ -34,8 +34,7 @@ body-classes: home-page
     <div class="now">
       <h2>Actualmente</h2>
       <ul>
-        <li><a href="projects/carga-academica/index.html">Diseño un flujo de asignación de carga académica.</a></li>
-        <li><a href="projects/ccr/index.html">Comparo modelos para reconocer CCR en fotografías submarinas.</a></li>
+        <li><a href="projects/ccr/index.html">Desarrollo y evalúo modelos de visión por computador para reconocer organismos bentónicos en fotografías submarinas y estimar su cobertura.</a></li>
       </ul>
     </div>
   </header>
@@ -47,14 +46,6 @@ body-classes: home-page
         <a class="text-link" href="projects/index.html">Ver catálogo completo</a>
       </div>
       <div class="featured-list">
-        <article class="featured-project">
-          <img src="assets/proyectos/carga-academica/flujo.svg" width="560" height="315" loading="lazy" alt="Flujo con tres pasos: propuesta, revisión y acuerdo.">
-          <div class="featured-project-copy">
-            <p class="project-status">Diseño en curso</p>
-            <h3><a href="projects/carga-academica/index.html">Asignación de carga académica</a></h3>
-            <p>Dirijo un proyecto para automatizar la asignación de carga académica en una unidad universitaria. Levanto requisitos, modelo el proceso y coordino las decisiones de diseño con usuarios y con el ingeniero de software a cargo de la implementación.</p>
-          </div>
-        </article>
         <article class="featured-project">
           <img src="assets/proyectos/ccr/cuadricula.svg" width="560" height="315" loading="lazy" alt="Ejemplo sintético: clasificar un recorte de la cuadrícula y estimar la superficie coloreada dentro de él.">
           <div class="featured-project-copy">
@@ -69,6 +60,14 @@ body-classes: home-page
             <p class="project-status">Sitio publicado</p>
             <h3><a href="projects/lif-web/index.html">Sitio institucional del LIF</a></h3>
             <p>Participé en el desarrollo del sitio web del Laboratorio de Lenguaje, Interacción y Fenomenología de la UC. El sitio reúne información del equipo, sus proyectos y publicaciones.</p>
+          </div>
+        </article>
+        <article class="featured-project">
+          <img src="assets/proyectos/metodos-numericos/prufer-mapa-te.svg" loading="lazy" alt="Gráfico del mapa T(E) de Prüfer para un potencial nulo.">
+          <div class="featured-project-copy">
+            <p class="project-status">Computación científica</p>
+            <h3><a href="projects/metodos-numericos-qm/index.html">Métodos numéricos para mecánica cuántica</a></h3>
+            <p>Desarrollé guías e implementaciones en Python de los métodos de Prüfer y Shooting para aproximar valores propios de la ecuación de Schrödinger en intervalos finitos.</p>
           </div>
         </article>
       </div>

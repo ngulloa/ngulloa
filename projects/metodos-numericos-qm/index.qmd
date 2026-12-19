@@ -10,17 +10,13 @@ image: ../../assets/proyectos/metodos-numericos/prufer-mapa-te.svg
 image-alt: Gráfico del mapa T(E) de Prüfer para potencial nulo en [-2, 2].
 ---
 
-Desarrollé un recurso pedagógico que conecta la explicación matemática de los métodos de Prüfer y Shooting con implementaciones en Python. El proyecto muestra cómo aproximar valores propios de la ecuación de Schrödinger simplificada en un intervalo finito, a partir de un potencial conocido. Fue realizado con la orientación del profesor Rafael Benguria Donoso, quien figura como profesor en las guías del repositorio.
-
 ## Contexto y objetivo
 
-Recurso académico realizado con orientación del profesor Rafael Benguria Donoso. Las guías acreditan a Nicolás Ulloa Gatica como estudiante y a Rafael Benguria Donoso como profesor.
-
-Conectar la explicación matemática con implementaciones para explorar valores propios de una ecuación de Schrödinger simplificada.
+El proyecto muestra cómo aproximar valores propios de la ecuación de Schrödinger simplificada en un intervalo finito, a partir de un potencial conocido. Lo realicé con la orientación del profesor Rafael Benguria Donoso, acreditado en las guías.
 
 ## Mi aporte
 
-Desarrollo de guías e implementaciones pedagógicas en Python.
+Redacté las guías de Prüfer y Shooting e implementé ambos métodos en Python.
 
 ## Herramientas
 

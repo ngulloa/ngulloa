@@ -43,7 +43,7 @@ Guías de Prüfer y Shooting con implementaciones en Python, realizadas con orie
 
 ::: {.resource-card .resource-card--secondary}
 ```{=html}
-<img class="resource-card-image resource-card-image--document" src="../assets/dinamica/formulas-dinamica.webp" alt="Primera página del formulario de Dinámica." width="459" height="594" loading="lazy">
+<img class="resource-card-image" src="../assets/dinamica/formulas-dinamica.webp" alt="Primera página del formulario de Dinámica." width="459" height="594" loading="lazy">
 ```
 
 ## [Dinámica](dinamica/index.qmd)

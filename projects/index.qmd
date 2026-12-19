@@ -7,7 +7,6 @@ body-classes: listing-page
 page-layout: full
 listing:
   contents:
-  - carga-academica/index.qmd
   - ccr/index.qmd
   - lif-web/index.qmd
   - metodos-numericos-qm/index.qmd

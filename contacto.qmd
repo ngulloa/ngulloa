@@ -5,7 +5,7 @@ toc: false
 body-classes: contact-page
 ---
 
-Puedes escribirme para conversar sobre proyectos de software, análisis de procesos, investigación aplicada o clases de apoyo universitario. Mi trabajo público está disponible en GitHub.
+También puedes escribirme por clases de apoyo universitario o explorar mi trabajo público en GitHub.
 
 ```{=html}
 <!-- contactos-pagina -->

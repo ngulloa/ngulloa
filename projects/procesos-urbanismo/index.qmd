@@ -7,13 +7,9 @@ categories:
 toc: false
 ---
 
-Participé en un proyecto municipal orientado a mejorar el proceso de resolución de trámites de urbanismo de la Dirección de Obras Municipales, con un enfoque de gestión de procesos.
-
 ## Contexto y objetivo
 
-Proyecto municipal en una Dirección de Obras Municipales.
-
-Mejorar el proceso de resolución de trámites de urbanismo mediante gestión de procesos.
+El proyecto abordó la resolución de trámites de urbanismo desde la gestión de procesos.
 
 ## Mi aporte
 

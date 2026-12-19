@@ -9,17 +9,13 @@ image: ../../assets/proyectos/lif/lif-portada.jpg
 image-alt: Portada del sitio del LIF, con navegación y accesos a proyectos y contacto.
 ---
 
-Participé en el desarrollo del sitio web institucional del Laboratorio de Lenguaje, Interacción y Fenomenología de la Pontificia Universidad Católica de Chile. El sitio reúne información sobre el laboratorio, su equipo y su actividad académica, y ofrece un punto de acceso a sus proyectos, publicaciones y contacto.
-
 ## Contexto y objetivo
 
-Laboratorio de Lenguaje, Interacción y Fenomenología, Pontificia Universidad Católica de Chile.
-
-Reunir y hacer accesible la información institucional y la actividad académica del laboratorio.
+El sitio reúne información sobre el equipo y la actividad académica del laboratorio. Facilita el acceso a sus proyectos, publicaciones y datos de contacto.
 
 ## Mi aporte
 
-Participación en el desarrollo del sitio institucional.
+Participé en el desarrollo del sitio institucional.
 
 ## Herramientas
 

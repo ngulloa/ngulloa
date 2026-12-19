@@ -1,0 +1,43 @@
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const menuButton = document.querySelector(".navbar-toggler");
+  menuButton?.removeAttribute("role");
+  document.querySelector("#quarto-header")?.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && menuButton?.getAttribute("aria-expanded") === "true") {
+      menuButton.click();
+      menuButton.focus();
+    }
+  });
+
+  const search = document.querySelector("#quarto-search");
+  if (!search) return;
+  const label = search.title;
+
+  function labelSearch() {
+    search.querySelector(".aa-Autocomplete")?.setAttribute("aria-label", label);
+    const trigger = search.querySelector(".aa-DetachedSearchButton");
+    if (trigger) {
+      trigger.title = label;
+      trigger.setAttribute("aria-label", label);
+    }
+    const overlay = document.querySelector(".aa-DetachedOverlay");
+    if (!overlay) return;
+    overlay.querySelector(".aa-Input")?.setAttribute("aria-label", label);
+    // The autocomplete manages focus on the options and follows the URL on Enter.
+    for (const link of overlay.querySelectorAll(".aa-Item[role='option'] a[href]")) {
+      link.tabIndex = -1;
+    }
+  }
+
+  const searchObserver = new MutationObserver(labelSearch);
+  searchObserver.observe(search, { childList: true, subtree: true });
+  const overlayObserver = new MutationObserver(labelSearch);
+  new MutationObserver(() => {
+    const overlay = document.querySelector(".aa-DetachedOverlay");
+    overlayObserver.disconnect();
+    if (overlay) overlayObserver.observe(overlay, { childList: true, subtree: true });
+    labelSearch();
+  }).observe(document.body, { childList: true });
+  labelSearch();
+});
+</script>

@@ -7,13 +7,9 @@ categories:
 toc: false
 ---
 
-Trabajé en un proyecto con la Municipalidad de Pudahuel para diseñar y evaluar alternativas de mejora del retiro de residuos voluminosos. La propuesta abordó la complejidad del proceso mediante modelación lineal y un enfoque de optimización.
-
 ## Contexto y objetivo
 
-Proyecto con la Municipalidad de Pudahuel.
-
-Diseñar y evaluar alternativas de mejora para el retiro de residuos voluminosos.
+El proyecto se realizó con la Municipalidad de Pudahuel. Buscó evaluar distintas formas de organizar el retiro de residuos voluminosos.
 
 ## Mi aporte
 
@@ -21,7 +17,7 @@ Participación en la propuesta de modelación y evaluación de alternativas.
 
 ## Herramientas
 
-Modelación lineal, Optimización.
+Modelación lineal y optimización.
 
 ## Resultado
 
