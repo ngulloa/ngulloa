@@ -38,7 +38,7 @@ Participé durante un año en la organización del capítulo estudiantil SIAM-PU
 | Colaboración | Git, GitHub |
 | IA e imágenes | YOLOv5, visión por computador y reconocimiento de imágenes |
 | Electrónica y prototipado | Arduino y programación de ESP32 |
-| Conocimientos complementarios | C y Kotlin |
+| Otros lenguajes | C y Kotlin |
 
 ## Docencia
 
