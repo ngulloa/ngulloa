@@ -38,6 +38,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="../../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../../">
+<link href="../../assets/ui/favicon.svg" rel="icon" type="image/svg+xml">
 <script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="../../site_libs/quarto-html/popper.min.js"></script>
@@ -47,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-dark-85a3acc908edc3a11a86c47ee3a95dc2.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-6c4d0c2d660dda3519848b8baa77e632.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
+<link href="../../site_libs/bootstrap/bootstrap-00cf421961fd135418b923105ea56568.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -75,8 +76,98 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Buscar"
   }
 }</script>
+<script>
+(() => {
+  const key = "portfolio-theme";
+  const root = document.documentElement;
+  const system = typeof matchMedia === "function" ? matchMedia("(prefers-color-scheme: light)") : null;
+  const labels = { light: "Claro", dark: "Oscuro", system: "Del sistema" };
+  let preference;
+  let control;
+
+  try { preference = localStorage.getItem(key); } catch {}
+  if (preference !== "light" && preference !== "dark") preference = "system";
+
+  function applyTheme() {
+    const theme = preference === "system" ? (system?.matches ? "light" : "dark") : preference;
+    root.dataset.portfolioTheme = theme;
+    if (!control) return;
+
+    control.querySelector("summary").setAttribute("aria-label", "Elegir tema. Tema actual: " + labels[theme].toLowerCase());
+    for (const option of control.querySelectorAll("input")) {
+      option.checked = option.value === preference;
+    }
+  }
+
+  applyTheme();
+  system?.addEventListener("change", applyTheme);
+  window.addEventListener("storage", (event) => {
+    if (event.key !== key && event.key !== null) return;
+    preference = event.newValue === "light" || event.newValue === "dark" ? event.newValue : "system";
+    applyTheme();
+  });
+
+  document.addEventListener("DOMContentLoaded", () => {
+    const navbar = document.querySelector("#quarto-header .navbar-container");
+    if (!navbar) return;
+
+    control = document.createElement("details");
+    control.className = "theme-control";
+    control.innerHTML = `
+      <summary title="Elegir tema">
+        <svg class="theme-sun" aria-hidden="true" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="4"/>
+          <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/>
+        </svg>
+        <svg class="theme-moon" aria-hidden="true" viewBox="0 0 24 24">
+          <path d="M20.5 15.2A8.8 8.8 0 0 1 9 3.5a8.8 8.8 0 1 0 11.5 11.7Z"/>
+        </svg>
+      </summary>
+      <fieldset class="theme-options">
+        <legend class="visually-hidden">Preferencia de tema</legend>
+        ${Object.entries(labels).map(([value, label]) => `
+          <label><input type="radio" name="portfolio-theme" value="${value}"> ${label}</label>
+        `).join("")}
+      </fieldset>`;
+
+    const button = control.querySelector("summary");
+    control.addEventListener("change", (event) => {
+      preference = event.target.value;
+      try {
+        if (preference === "system") localStorage.removeItem(key);
+        else localStorage.setItem(key, preference);
+      } catch {}
+      applyTheme();
+    });
+    control.addEventListener("keydown", (event) => {
+      if (event.key !== "Escape" || !control.open) return;
+      control.open = false;
+      button.focus();
+    });
+    control.addEventListener("focusout", (event) => {
+      if (event.relatedTarget && !control.contains(event.relatedTarget)) control.open = false;
+    });
+    document.addEventListener("pointerdown", (event) => {
+      if (!control.contains(event.target)) control.open = false;
+    });
+
+    navbar.prepend(control);
+    applyTheme();
+  });
+})();
+</script>
 
 
+<meta property="og:title" content="Métodos numéricos para mecánica cuántica – Nicolás Ulloa Gatica">
+<meta property="og:description" content="Guías e implementaciones en Python de Prüfer y Shooting para aproximar valores propios en intervalos finitos.">
+<meta property="og:image" content="https://ngulloa.github.io/ngulloa/assets/proyectos/metodos-numericos/prufer-mapa-te.svg">
+<meta property="og:site_name" content="Nicolás Ulloa Gatica">
+<meta property="og:image:alt" content="Gráfico del mapa T(E) de Prüfer para potencial nulo en [-2, 2].">
+<meta name="twitter:title" content="Métodos numéricos para mecánica cuántica – Nicolás Ulloa Gatica">
+<meta name="twitter:description" content="Guías e implementaciones en Python de Prüfer y Shooting para aproximar valores propios en intervalos finitos.">
+<meta name="twitter:image" content="https://ngulloa.github.io/ngulloa/assets/proyectos/metodos-numericos/prufer-mapa-te.svg">
+<meta name="twitter:image:alt" content="Gráfico del mapa T(E) de Prüfer para potencial nulo en [-2, 2].">
+<meta name="twitter:card" content="summary_large_image">
 </head>
 
 <body class="nav-fixed fullcontent quarto-light">
@@ -291,7 +382,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/ngulloa\.github\.io\/ngulloa\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }

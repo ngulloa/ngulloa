@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Experiencia, formación y habilidades de Nicolás Ulloa Gatica.">
+<meta name="description" content="Formación, investigación, colaboraciones y docencia de Nicolás Ulloa Gatica.">
 
 <title>Trayectoria – Nicolás Ulloa Gatica</title>
 <style>
@@ -38,6 +38,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
+<link href="./assets/ui/favicon.svg" rel="icon" type="image/svg+xml">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
@@ -47,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-85a3acc908edc3a11a86c47ee3a95dc2.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-6c4d0c2d660dda3519848b8baa77e632.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-00cf421961fd135418b923105ea56568.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -75,8 +76,94 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Buscar"
   }
 }</script>
+<script>
+(() => {
+  const key = "portfolio-theme";
+  const root = document.documentElement;
+  const system = typeof matchMedia === "function" ? matchMedia("(prefers-color-scheme: light)") : null;
+  const labels = { light: "Claro", dark: "Oscuro", system: "Del sistema" };
+  let preference;
+  let control;
+
+  try { preference = localStorage.getItem(key); } catch {}
+  if (preference !== "light" && preference !== "dark") preference = "system";
+
+  function applyTheme() {
+    const theme = preference === "system" ? (system?.matches ? "light" : "dark") : preference;
+    root.dataset.portfolioTheme = theme;
+    if (!control) return;
+
+    control.querySelector("summary").setAttribute("aria-label", "Elegir tema. Tema actual: " + labels[theme].toLowerCase());
+    for (const option of control.querySelectorAll("input")) {
+      option.checked = option.value === preference;
+    }
+  }
+
+  applyTheme();
+  system?.addEventListener("change", applyTheme);
+  window.addEventListener("storage", (event) => {
+    if (event.key !== key && event.key !== null) return;
+    preference = event.newValue === "light" || event.newValue === "dark" ? event.newValue : "system";
+    applyTheme();
+  });
+
+  document.addEventListener("DOMContentLoaded", () => {
+    const navbar = document.querySelector("#quarto-header .navbar-container");
+    if (!navbar) return;
+
+    control = document.createElement("details");
+    control.className = "theme-control";
+    control.innerHTML = `
+      <summary title="Elegir tema">
+        <svg class="theme-sun" aria-hidden="true" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="4"/>
+          <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/>
+        </svg>
+        <svg class="theme-moon" aria-hidden="true" viewBox="0 0 24 24">
+          <path d="M20.5 15.2A8.8 8.8 0 0 1 9 3.5a8.8 8.8 0 1 0 11.5 11.7Z"/>
+        </svg>
+      </summary>
+      <fieldset class="theme-options">
+        <legend class="visually-hidden">Preferencia de tema</legend>
+        ${Object.entries(labels).map(([value, label]) => `
+          <label><input type="radio" name="portfolio-theme" value="${value}"> ${label}</label>
+        `).join("")}
+      </fieldset>`;
+
+    const button = control.querySelector("summary");
+    control.addEventListener("change", (event) => {
+      preference = event.target.value;
+      try {
+        if (preference === "system") localStorage.removeItem(key);
+        else localStorage.setItem(key, preference);
+      } catch {}
+      applyTheme();
+    });
+    control.addEventListener("keydown", (event) => {
+      if (event.key !== "Escape" || !control.open) return;
+      control.open = false;
+      button.focus();
+    });
+    control.addEventListener("focusout", (event) => {
+      if (event.relatedTarget && !control.contains(event.relatedTarget)) control.open = false;
+    });
+    document.addEventListener("pointerdown", (event) => {
+      if (!control.contains(event.target)) control.open = false;
+    });
+
+    navbar.prepend(control);
+    applyTheme();
+  });
+})();
+</script>
 
 
+<meta property="og:title" content="Trayectoria – Nicolás Ulloa Gatica">
+<meta property="og:description" content="Formación, investigación, colaboraciones y docencia de Nicolás Ulloa Gatica.">
+<meta property="og:site_name" content="Nicolás Ulloa Gatica">
+<meta name="twitter:title" content="Trayectoria – Nicolás Ulloa Gatica">
+<meta name="twitter:description" content="Formación, investigación, colaboraciones y docencia de Nicolás Ulloa Gatica.">
+<meta name="twitter:card" content="summary">
 </head>
 
 <body class="nav-fixed quarto-light">
@@ -132,14 +219,14 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">En esta página</h2>
    
   <ul>
-  <li><a href="#experiencia" id="toc-experiencia" class="nav-link active" data-scroll-target="#experiencia">Experiencia</a>
+  <li><a href="#formación" id="toc-formación" class="nav-link active" data-scroll-target="#formación">Formación</a></li>
+  <li><a href="#investigación-y-colaboraciones" id="toc-investigación-y-colaboraciones" class="nav-link" data-scroll-target="#investigación-y-colaboraciones">Investigación y colaboraciones</a>
   <ul class="collapse">
-  <li><a href="#asistente-técnico-y-programador-lif-uc" id="toc-asistente-técnico-y-programador-lif-uc" class="nav-link" data-scroll-target="#asistente-técnico-y-programador-lif-uc">Asistente técnico y programador · LIF, UC</a></li>
-  <li><a href="#desarrollo-de-software-y-sitios-web" id="toc-desarrollo-de-software-y-sitios-web" class="nav-link" data-scroll-target="#desarrollo-de-software-y-sitios-web">Desarrollo de software y sitios web</a></li>
-  <li><a href="#física-y-gestión-de-procesos" id="toc-física-y-gestión-de-procesos" class="nav-link" data-scroll-target="#física-y-gestión-de-procesos">Física y gestión de procesos</a></li>
+  <li><a href="#laboratorio-de-lenguaje-interacción-y-fenomenología-uc" id="toc-laboratorio-de-lenguaje-interacción-y-fenomenología-uc" class="nav-link" data-scroll-target="#laboratorio-de-lenguaje-interacción-y-fenomenología-uc">Laboratorio de Lenguaje, Interacción y Fenomenología, UC</a></li>
+  <li><a href="#investigación-aplicada" id="toc-investigación-aplicada" class="nav-link" data-scroll-target="#investigación-aplicada">Investigación aplicada</a></li>
+  <li><a href="#software-y-gestión-de-procesos" id="toc-software-y-gestión-de-procesos" class="nav-link" data-scroll-target="#software-y-gestión-de-procesos">Software y gestión de procesos</a></li>
   </ul></li>
   <li><a href="#participación-estudiantil" id="toc-participación-estudiantil" class="nav-link" data-scroll-target="#participación-estudiantil">Participación estudiantil</a></li>
-  <li><a href="#formación" id="toc-formación" class="nav-link" data-scroll-target="#formación">Formación</a></li>
   <li><a href="#habilidades" id="toc-habilidades" class="nav-link" data-scroll-target="#habilidades">Habilidades</a></li>
   <li><a href="#docencia" id="toc-docencia" class="nav-link" data-scroll-target="#docencia">Docencia</a></li>
   </ul>
@@ -155,7 +242,7 @@ ul.task-list li input[type="checkbox"] {
 
 <div>
   <div class="description">
-    Experiencia, formación y habilidades de Nicolás Ulloa Gatica.
+    Formación, investigación, colaboraciones y docencia de Nicolás Ulloa Gatica.
   </div>
 </div>
 
@@ -172,31 +259,29 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>Mi formación combina Ciencias de la Ingeniería, física y sistemas de información. Desarrollo software y sitios web, colaboro en proyectos de investigación y creo recursos educativos.</p>
-<section id="experiencia" class="level2">
-<h2 class="anchored" data-anchor-id="experiencia">Experiencia</h2>
-<section id="asistente-técnico-y-programador-lif-uc" class="level3">
-<h3 class="anchored" data-anchor-id="asistente-técnico-y-programador-lif-uc">Asistente técnico y programador · LIF, UC</h3>
-<p>A octubre de 2026, cuento con tres años de colaboración como asistente técnico y programador en el Laboratorio de Lenguaje, Interacción y Fenomenología de la Pontificia Universidad Católica de Chile, trabajando con equipos interdisciplinarios.</p>
-<p>Proyectos relacionados: <a href="./projects/lif-web/index.html">sitio institucional del LIF</a> y <a href="./projects/termografia-yolov5/index.html">visión por computación en imágenes térmicas</a>.</p>
+<section id="formación" class="level2">
+<h2 class="anchored" data-anchor-id="formación">Formación</h2>
+<p>Estudio Ingeniería en la <strong>Pontificia Universidad Católica de Chile</strong>, con Major en Física y Minor en Tecnologías de la Información. Mi meta es titularme en Ingeniería Civil en Computación.</p>
 </section>
-<section id="desarrollo-de-software-y-sitios-web" class="level3">
-<h3 class="anchored" data-anchor-id="desarrollo-de-software-y-sitios-web">Desarrollo de software y sitios web</h3>
-<p>Desarrollo software para gestión de procesos y soluciones de backend y frontend. También construyo sitios en WordPress, incluyendo landing pages y comercio electrónico, y trabajo en inteligencia artificial, visión por computación y reconocimiento de imágenes.</p>
+<section id="investigación-y-colaboraciones" class="level2">
+<h2 class="anchored" data-anchor-id="investigación-y-colaboraciones">Investigación y colaboraciones</h2>
+<section id="laboratorio-de-lenguaje-interacción-y-fenomenología-uc" class="level3">
+<h3 class="anchored" data-anchor-id="laboratorio-de-lenguaje-interacción-y-fenomenología-uc">Laboratorio de Lenguaje, Interacción y Fenomenología, UC</h3>
+<p>A octubre de 2026, cuento con tres años de colaboración como asistente técnico y programador en el Laboratorio de Lenguaje, Interacción y Fenomenología de la Pontificia Universidad Católica de Chile. Trabajé con equipos interdisciplinarios y participé en el desarrollo de su <a href="./projects/lif-web/index.html">sitio institucional</a>.</p>
 </section>
-<section id="física-y-gestión-de-procesos" class="level3">
-<h3 class="anchored" data-anchor-id="física-y-gestión-de-procesos">Física y gestión de procesos</h3>
-<p>He participado en un <a href="./projects/kerr/index.html">proyecto semestral sobre el efecto Kerr</a>, en la <a href="./projects/procesos-urbanismo/index.html">mejora de procesos de urbanismo municipal</a> y en una <a href="./projects/voluminosos-pudahuel/index.html">propuesta de modelación para retiro de voluminosos en Pudahuel</a>.</p>
+<section id="investigación-aplicada" class="level3">
+<h3 class="anchored" data-anchor-id="investigación-aplicada">Investigación aplicada</h3>
+<p>Comparo modelos de visión por computador sobre recortes anotados para estudiar la <a href="./projects/ccr/index.html">cobertura de CCR</a>. También he trabajado en <a href="./projects/termografia-yolov5/index.html">reconocimiento de imágenes térmicas con YOLOv5</a> y participé en un proyecto semestral sobre el <a href="./projects/kerr/index.html">efecto Kerr</a>.</p>
+</section>
+<section id="software-y-gestión-de-procesos" class="level3">
+<h3 class="anchored" data-anchor-id="software-y-gestión-de-procesos">Software y gestión de procesos</h3>
+<p>Uso Python para programación científica y análisis. El <a href="https://github.com/ngulloa/metodos_numericos_qm">repositorio de métodos numéricos</a> reúne mis implementaciones de Prüfer y Shooting. Desarrollo software para gestión de procesos y sitios en WordPress.</p>
+<p>En gestión, dirijo el diseño del <a href="./projects/carga-academica/index.html">flujo de asignación de carga académica</a>. También he participado en proyectos de <a href="./projects/procesos-urbanismo/index.html">procesos de urbanismo municipal</a> y <a href="./projects/voluminosos-pudahuel/index.html">retiro de voluminosos en Pudahuel</a>.</p>
 </section>
 </section>
 <section id="participación-estudiantil" class="level2">
 <h2 class="anchored" data-anchor-id="participación-estudiantil">Participación estudiantil</h2>
-<p>Participé durante un año en la organización del capítulo estudiantil SIAM-PUC, colaborando en la redacción de estatutos y su funcionamiento junto a otros cuatro compañeros. Me desempeñé como tesorero en una de sus directivas.</p>
-<p>SIAM corresponde a Society for Industrial and Applied Mathematics. El cargo figura en el <a href="https://sites.google.com/uc.cl/capitulosiampuc/acerca">historial del capítulo</a>.</p>
-</section>
-<section id="formación" class="level2">
-<h2 class="anchored" data-anchor-id="formación">Formación</h2>
-<p>Estudiante de la Pontificia Universidad Católica de Chile, en vías de titulación como Ingeniero Civil en Computación. Mi formación en Ciencias de la Ingeniería combina física y sistemas de información.</p>
+<p>Participé durante un año en la organización del capítulo estudiantil SIAM-PUC, colaborando en la redacción de estatutos y su funcionamiento junto a otros cuatro compañeros. Me desempeñé como tesorero en una de sus directivas. El cargo figura en el <a href="https://sites.google.com/uc.cl/capitulosiampuc/acerca">historial del capítulo de la Society for Industrial and Applied Mathematics</a>.</p>
 </section>
 <section id="habilidades" class="level2">
 <h2 class="anchored" data-anchor-id="habilidades">Habilidades</h2>
@@ -230,15 +315,15 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 <tr class="odd">
 <td>IA e imágenes</td>
-<td>YOLOv5, visión por computación y reconocimiento de imágenes</td>
+<td>YOLOv5, visión por computador y reconocimiento de imágenes</td>
 </tr>
 <tr class="even">
 <td>Electrónica y prototipado</td>
 <td>Arduino y programación de ESP32</td>
 </tr>
 <tr class="odd">
-<td>Conocimientos complementarios</td>
-<td>C y Kotlin, con menor experiencia</td>
+<td>Otros lenguajes</td>
+<td>C y Kotlin</td>
 </tr>
 </tbody>
 </table>
@@ -324,7 +409,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/ngulloa\.github\.io\/ngulloa\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
