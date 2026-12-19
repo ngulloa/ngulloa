@@ -212,7 +212,7 @@ main.content a:not(.anchorjs-link):active {
 
 .aa-DetachedOverlay li.aa-Item[aria-selected="true"] .search-item,
 #quarto-search-results li.aa-Item[aria-selected="true"] .search-item {
-  color: var(--canvas);
+  color: var(--contrast-accent);
   background: var(--accent);
 }
 
@@ -234,14 +234,22 @@ main.content a:not(.anchorjs-link):active {
 
 .aa-DetachedOverlay li.aa-Item[aria-selected="true"] .search-item mark.search-match,
 #quarto-search-results li.aa-Item[aria-selected="true"] .search-item mark.search-match {
-  color: var(--canvas);
-  background: color-mix(in srgb, var(--canvas) 16%, transparent);
+  color: var(--contrast-accent);
+  background: color-mix(in srgb, var(--contrast-accent) 18%, transparent);
 }
 
-.aa-DetachedOverlay mark.search-match,
-#quarto-search-results mark.search-match {
+:is(.aa-DetachedOverlay, #quarto-search-results) .aa-Item[aria-selected="false"] .search-item mark.search-match {
   color: var(--ink);
-  background: var(--border);
+  background: var(--surface-strong);
+}
+
+:is(.aa-DetachedOverlay, #quarto-search-results) .search-result-more {
+  color: var(--muted);
+  background: var(--surface);
+}
+:is(.aa-DetachedOverlay, #quarto-search-results) .aa-Item[aria-selected="true"] .search-result-more {
+  color: var(--contrast-accent);
+  background: var(--accent);
 }
 
 footer.footer, footer.footer .nav-footer {
@@ -383,22 +391,6 @@ main.content a:not(.anchorjs-link):hover, .home-page #quarto-content a:hover { c
 }
 .theme-options label:hover { background: var(--surface-strong); }
 .theme-options input { accent-color: var(--accent); }
-
-.aa-DetachedOverlay li.aa-Item[aria-selected="true"] .search-item,
-#quarto-search-results li.aa-Item[aria-selected="true"] .search-item,
-.aa-DetachedOverlay li.aa-Item[aria-selected="true"] .search-item :is(
-    .search-result-section, .search-result-text, .search-result-title-container, .search-result-text-container
-  ),
-#quarto-search-results li.aa-Item[aria-selected="true"] .search-item :is(
-    .search-result-section, .search-result-text, .search-result-title-container, .search-result-text-container
-  ) {
-  color: var(--contrast-accent);
-}
-.aa-DetachedOverlay li.aa-Item[aria-selected="true"] .search-item mark.search-match,
-#quarto-search-results li.aa-Item[aria-selected="true"] .search-item mark.search-match {
-  color: var(--contrast-accent);
-  background: color-mix(in srgb, var(--contrast-accent) 18%, transparent);
-}
 
 #quarto-sidebar, #quarto-margin-sidebar {
   --quarto-scss-export-sidebar-fg: var(--muted);
