@@ -4,35 +4,35 @@
     "href": "trayectoria.html",
     "title": "Trayectoria",
     "section": "",
-    "text": "Mi formación combina Ciencias de la Ingeniería, física y sistemas de información. Desarrollo software y sitios web, colaboro en proyectos de investigación y creo recursos educativos."
+    "text": "Estudio Ingeniería en la Pontificia Universidad Católica de Chile, con Major en Física y Minor en Tecnologías de la Información. Mi meta es titularme en Ingeniería Civil en Computación."
   },
   {
-    "objectID": "trayectoria.html#experiencia",
-    "href": "trayectoria.html#experiencia",
+    "objectID": "trayectoria.html#formación",
+    "href": "trayectoria.html#formación",
     "title": "Trayectoria",
-    "section": "Experiencia",
-    "text": "Experiencia\n\nAsistente técnico y programador · LIF, UC\nA octubre de 2026, cuento con tres años de colaboración como asistente técnico y programador en el Laboratorio de Lenguaje, Interacción y Fenomenología de la Pontificia Universidad Católica de Chile, trabajando con equipos interdisciplinarios.\nProyectos relacionados: sitio institucional del LIF y visión por computación en imágenes térmicas.\n\n\nDesarrollo de software y sitios web\nDesarrollo software para gestión de procesos y soluciones de backend y frontend. También construyo sitios en WordPress, incluyendo landing pages y comercio electrónico, y trabajo en inteligencia artificial, visión por computación y reconocimiento de imágenes.\n\n\nFísica y gestión de procesos\nHe participado en un proyecto semestral sobre el efecto Kerr, en la mejora de procesos de urbanismo municipal y en una propuesta de modelación para retiro de voluminosos en Pudahuel."
+    "section": "",
+    "text": "Estudio Ingeniería en la Pontificia Universidad Católica de Chile, con Major en Física y Minor en Tecnologías de la Información. Mi meta es titularme en Ingeniería Civil en Computación."
+  },
+  {
+    "objectID": "trayectoria.html#investigación-y-colaboraciones",
+    "href": "trayectoria.html#investigación-y-colaboraciones",
+    "title": "Trayectoria",
+    "section": "Investigación y colaboraciones",
+    "text": "Investigación y colaboraciones\n\nLaboratorio de Lenguaje, Interacción y Fenomenología, UC\nA octubre de 2026, cuento con tres años de colaboración como asistente técnico y programador en el Laboratorio de Lenguaje, Interacción y Fenomenología de la Pontificia Universidad Católica de Chile. Trabajé con equipos interdisciplinarios y participé en el desarrollo de su sitio institucional.\n\n\nInvestigación aplicada\nComparo modelos de visión por computador sobre recortes anotados para estudiar la cobertura de CCR. También he trabajado en reconocimiento de imágenes térmicas con YOLOv5 y participé en un proyecto semestral sobre el efecto Kerr.\n\n\nSoftware y gestión de procesos\nUso Python para programación científica y análisis. El repositorio de métodos numéricos reúne mis implementaciones de Prüfer y Shooting. Desarrollo software para gestión de procesos y sitios en WordPress.\nEn gestión, dirijo el diseño del flujo de asignación de carga académica. También he participado en proyectos de procesos de urbanismo municipal y retiro de voluminosos en Pudahuel."
   },
   {
     "objectID": "trayectoria.html#participación-estudiantil",
     "href": "trayectoria.html#participación-estudiantil",
     "title": "Trayectoria",
     "section": "Participación estudiantil",
-    "text": "Participación estudiantil\nParticipé durante un año en la organización del capítulo estudiantil SIAM-PUC, colaborando en la redacción de estatutos y su funcionamiento junto a otros cuatro compañeros. Me desempeñé como tesorero en una de sus directivas.\nSIAM corresponde a Society for Industrial and Applied Mathematics. El cargo figura en el historial del capítulo."
-  },
-  {
-    "objectID": "trayectoria.html#formación",
-    "href": "trayectoria.html#formación",
-    "title": "Trayectoria",
-    "section": "Formación",
-    "text": "Formación\nEstudiante de la Pontificia Universidad Católica de Chile, en vías de titulación como Ingeniero Civil en Computación. Mi formación en Ciencias de la Ingeniería combina física y sistemas de información."
+    "text": "Participación estudiantil\nParticipé durante un año en la organización del capítulo estudiantil SIAM-PUC, colaborando en la redacción de estatutos y su funcionamiento junto a otros cuatro compañeros. Me desempeñé como tesorero en una de sus directivas. El cargo figura en el historial del capítulo de la Society for Industrial and Applied Mathematics."
   },
   {
     "objectID": "trayectoria.html#habilidades",
     "href": "trayectoria.html#habilidades",
     "title": "Trayectoria",
     "section": "Habilidades",
-    "text": "Habilidades\n\n\n\n\n\n\n\nÁmbito\nHerramientas y experiencia\n\n\n\n\nLenguajes principales\nPython, SQL\n\n\nDesarrollo y datos\nDjango, PostgreSQL, backend y frontend\n\n\nDesarrollo web\nWordPress, Quarto\n\n\nColaboración\nGit, GitHub\n\n\nIA e imágenes\nYOLOv5, visión por computación y reconocimiento de imágenes\n\n\nElectrónica y prototipado\nArduino y programación de ESP32\n\n\nConocimientos complementarios\nC y Kotlin, con menor experiencia"
+    "text": "Habilidades\n\n\n\n\n\n\n\nÁmbito\nHerramientas y experiencia\n\n\n\n\nLenguajes principales\nPython, SQL\n\n\nDesarrollo y datos\nDjango, PostgreSQL, backend y frontend\n\n\nDesarrollo web\nWordPress, Quarto\n\n\nColaboración\nGit, GitHub\n\n\nIA e imágenes\nYOLOv5, visión por computador y reconocimiento de imágenes\n\n\nElectrónica y prototipado\nArduino y programación de ESP32\n\n\nConocimientos complementarios\nC y Kotlin"
   },
   {
     "objectID": "trayectoria.html#docencia",
@@ -193,7 +193,7 @@
     "href": "projects/lif-web/index.html#resultado",
     "title": "Sitio institucional del LIF",
     "section": "Resultado",
-    "text": "Resultado\nSitio web público con secciones de equipo, proyectos, publicaciones y contacto."
+    "text": "Resultado\nSitio web público con secciones de equipo, proyectos, publicaciones y contacto.\nEl alcance documentado es el sitio informativo público. La captura muestra la navegación y los accesos que se implementaron."
   },
   {
     "objectID": "projects/lif-web/index.html#imágenes-del-proyecto",
@@ -214,14 +214,91 @@
     "href": "projects/index.html",
     "title": "Proyectos",
     "section": "",
-    "text": "Una selección de proyectos que conectan programación, física, educación y gestión de procesos. Cada ficha presenta su contexto, mi participación y los materiales disponibles.\n\n\n\n\n\n\n\n\n\nSitio institucional del LIF\nDesarrollo del sitio institucional del Laboratorio de Lenguaje, Interacción y Fenomenología de la UC.\n\n\n\nDesarrollo web\n\n\n\n\n\n\n\n\n\n\n\nMétodos numéricos para mecánica cuántica\nGuías e implementaciones en Python de Prüfer y Shooting para aproximar valores propios en intervalos finitos.\n\n\n\nComputación científica\n\nEducación\n\n\n\n\n\n\n\n\n\n\n\nPrecálculo interactivo\nCompendio de precálculo con explicaciones, ejercicios y visualizaciones interactivas.\n\n\n\nDesarrollo web\n\nEducación\n\n\n\n\n\n\n\n\n\n\n\nVisión por computación en imágenes térmicas\nColaboración interdisciplinaria para apoyar el reconocimiento y etiquetado de regiones faciales con YOLOv5.\n\n\n\nInvestigación aplicada\n\nInteligencia artificial\n\n\n\n\n\n\n\n\n\nDemostración del efecto magnetoóptico Kerr\nExperimento de magnetoóptica en el laboratorio de spintrónica UC, con mediciones, automatización en LabVIEW e informe original.\n\n\n\nFísica experimental\n\n\n\n\n\n\n\n\n\n\n\nMejora de procesos de urbanismo municipal\nParticipación en un proyecto orientado a mejorar la resolución de trámites de urbanismo en una Dirección de Obras Municipales.\n\n\n\nGestión de procesos\n\n\n\n\n\n\n\n\n\nModelación para retiro de voluminosos en Pudahuel\nPropuesta de modelación lineal para evaluar alternativas de mejora del retiro municipal de residuos voluminosos.\n\n\n\nOptimización aplicada\n\n\n\n\n\n\n\n\nNo hay resultados"
+    "text": "Una selección de proyectos que conectan programación, física, educación y gestión de procesos. Cada ficha presenta su contexto, mi participación y los materiales disponibles.\n\n\n\n\n\n\n\n\n\nAsignación de carga académica\nDiseño en curso de un flujo para automatizar la asignación de carga académica en una unidad universitaria.\n\n\n\nSoftware\n\nGestión de procesos\n\n\n\n\n\n\n\n\n\n\n\nReconocimiento de alga crustosa coralina rosada (CCR)\nComparación de modelos de visión por computador en fotografías submarinas para estudiar cómo estimar la cobertura de CCR.\n\n\n\nVisión por computador\n\nInvestigación aplicada\n\n\n\n\n\n\n\n\n\n\n\nSitio institucional del LIF\nDesarrollo del sitio institucional del Laboratorio de Lenguaje, Interacción y Fenomenología de la UC.\n\n\n\nDesarrollo web\n\n\n\n\n\n\n\n\n\n\n\nMétodos numéricos para mecánica cuántica\nGuías e implementaciones en Python de Prüfer y Shooting para aproximar valores propios en intervalos finitos.\n\n\n\nComputación científica\n\nEducación\n\n\n\n\n\n\n\n\n\n\n\nPrecálculo interactivo\nCompendio de precálculo con explicaciones, ejercicios y visualizaciones interactivas.\n\n\n\nDesarrollo web\n\nEducación\n\n\n\n\n\n\n\n\n\n\n\nVisión por computación en imágenes térmicas\nColaboración interdisciplinaria para apoyar el reconocimiento y etiquetado de regiones faciales con YOLOv5.\n\n\n\nInvestigación aplicada\n\nInteligencia artificial\n\n\n\n\n\n\n\n\n\nDemostración del efecto magnetoóptico Kerr\nExperimento de magnetoóptica en el laboratorio de spintrónica UC, con mediciones, automatización en LabVIEW e informe original.\n\n\n\nFísica experimental\n\n\n\n\n\n\n\n\n\n\n\nMejora de procesos de urbanismo municipal\nParticipación en un proyecto orientado a mejorar la resolución de trámites de urbanismo en una Dirección de Obras Municipales.\n\n\n\nGestión de procesos\n\n\n\n\n\n\n\n\n\nModelación para retiro de voluminosos en Pudahuel\nPropuesta de modelación lineal para evaluar alternativas de mejora del retiro municipal de residuos voluminosos.\n\n\n\nOptimización aplicada\n\n\n\n\n\n\n\n\nNo hay resultados"
+  },
+  {
+    "objectID": "projects/carga-academica/index.html",
+    "href": "projects/carga-academica/index.html",
+    "title": "Asignación de carga académica",
+    "section": "",
+    "text": "Una unidad universitaria necesita coordinar propuestas de carga académica, revisarlas y registrar los acuerdos. El proyecto busca que los pasos, responsables y cambios puedan seguirse desde un mismo flujo."
+  },
+  {
+    "objectID": "projects/carga-academica/index.html#problema",
+    "href": "projects/carga-academica/index.html#problema",
+    "title": "Asignación de carga académica",
+    "section": "",
+    "text": "Una unidad universitaria necesita coordinar propuestas de carga académica, revisarlas y registrar los acuerdos. El proyecto busca que los pasos, responsables y cambios puedan seguirse desde un mismo flujo."
+  },
+  {
+    "objectID": "projects/carga-academica/index.html#mi-aporte",
+    "href": "projects/carga-academica/index.html#mi-aporte",
+    "title": "Asignación de carga académica",
+    "section": "Mi aporte",
+    "text": "Mi aporte\nDirijo un proyecto para automatizar la asignación de carga académica en una unidad universitaria. Levanto requisitos, modelo el proceso y coordino las decisiones de diseño con usuarios y con el ingeniero de software a cargo de la implementación.\nEn el modelo separo una propuesta preliminar del acuerdo y distingo una corrección durante la revisión de un cambio posterior a la aprobación."
+  },
+  {
+    "objectID": "projects/carga-academica/index.html#flujo-y-validación",
+    "href": "projects/carga-academica/index.html#flujo-y-validación",
+    "title": "Asignación de carga académica",
+    "section": "Flujo y validación",
+    "text": "Flujo y validación\n\n\n\nFlujo genérico de asignación de carga académica\n\n\nEjemplos hipotéticos para revisar el diseño con usuarios:\n\nDatos incompletos. Una propuesta sin un dato necesario vuelve a quien la preparó y queda pendiente de revisión hasta que se complete.\nCambio posterior a la aprobación. El acuerdo aprobado se conserva como referencia y el ajuste se presenta como una nueva propuesta para revisión."
+  },
+  {
+    "objectID": "projects/carga-academica/index.html#estado-y-límites",
+    "href": "projects/carga-academica/index.html#estado-y-límites",
+    "title": "Asignación de carga académica",
+    "section": "Estado y límites",
+    "text": "Estado y límites\nEl diseño está en curso. El diagrama y los ejemplos muestran el método de trabajo. La implementación y su efecto sobre el proceso todavía están por validar."
   },
   {
     "objectID": "contacto.html",
     "href": "contacto.html",
     "title": "Contacto",
     "section": "",
-    "text": "Si quieres conversar sobre un proyecto de software, un sitio en WordPress o clases de apoyo universitario, puedes escribirme. También puedes revisar mi trabajo público en GitHub.\n\n\nCorreongulloa@uc.cl\nWhatsApp+56 9 7413 6418\nGitHub@ngulloa"
+    "text": "Puedes escribirme para conversar sobre proyectos de software, análisis de procesos, investigación aplicada o clases de apoyo universitario. Mi trabajo público está disponible en GitHub.\nCorreongulloa@uc.clGitHub@ngulloaWhatsApp+56 9 7413 6418"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Software, automatización y visión por computador",
+    "section": "",
+    "text": "Nicolás Ulloa Gatica\n        Estudiante de Ingeniería UC\n      \n    \n    Correongulloa@uc.clGitHub@ngulloa\n  \n\n  \n    Software, automatización y visión por computador\n    Estudio Ingeniería en la Pontificia Universidad Católica de Chile, con Major en Física y Minor en Tecnologías de la Información. Me interesa cómo traducir procesos universitarios en software y cómo medir lo que aparece en una fotografía submarina.\n    Mi meta es titularme en Ingeniería Civil en Computación.\n    \n      Ver proyectos\n      Contactarme\n    \n    \n      Actualmente\n      \n        Diseño un flujo de asignación de carga académica.\n        Comparo modelos para reconocer CCR en fotografías submarinas.\n      \n    \n  \n\n  \n    \n      \n        Proyectos destacados\n        Ver catálogo completo\n      \n      \n        \n          \n          \n            Diseño en curso\n            Asignación de carga académica\n            Dirijo un proyecto para automatizar la asignación de carga académica en una unidad universitaria. Levanto requisitos, modelo el proceso y coordino las decisiones de diseño con usuarios y con el ingeniero de software a cargo de la implementación.\n          \n        \n        \n          \n          \n            Investigación en curso\n            Reconocimiento de alga crustosa coralina rosada (CCR)\n            Comparo modelos de visión por computador para identificar CCR en fotografías submarinas. El objetivo es estimar qué porcentaje del fondo cubre el alga.\n          \n        \n        \n          \n          \n            Sitio publicado\n            Sitio institucional del LIF\n            Participé en el desarrollo del sitio web del Laboratorio de Lenguaje, Interacción y Fenomenología de la UC. El sitio reúne información del equipo, sus proyectos y publicaciones.\n          \n        \n      \n    \n    \n    \n      TrayectoriaFormación en ingeniería y colaboraciones en software, investigación y gestión de procesos.Conocer mi trayectoria\n      Docencia y recursosMaterial universitario de matemática, física y programación.Explorar recursos educativos\n    \n  \n\n  \n  Lenguajes y herramientas\n  Autodiagnóstico de habilidades\n  Python\n7/107 de 10\nSQL\n5/105 de 10\nC\n3/103 de 10\nKotlin\n3/103 de 10\nR\n4/104 de 10\nWordPress\n6/106 de 10\nPHP\n5/105 de 10\nGitHub\n4/104 de 10\nFusion360\n5/105 de 10\nOdoo\n4/104 de 10\nGit\n3/103 de 10\nCSS\n4/104 de 10\nHTML\n5/105 de 10\n   Inglés B2\n\n\n  \n    Contacto\n    Puedes escribirme sobre proyectos de software, análisis de procesos o investigación aplicada.\n    Correongulloa@uc.clGitHub@ngulloa"
+  },
+  {
+    "objectID": "projects/ccr/index.html",
+    "href": "projects/ccr/index.html",
+    "title": "Reconocimiento de alga crustosa coralina rosada (CCR)",
+    "section": "",
+    "text": "Comparo modelos de visión por computador para identificar CCR en fotografías submarinas. El objetivo es estimar qué porcentaje del fondo cubre el alga."
+  },
+  {
+    "objectID": "projects/ccr/index.html#problema",
+    "href": "projects/ccr/index.html#problema",
+    "title": "Reconocimiento de alga crustosa coralina rosada (CCR)",
+    "section": "",
+    "text": "Comparo modelos de visión por computador para identificar CCR en fotografías submarinas. El objetivo es estimar qué porcentaje del fondo cubre el alga."
+  },
+  {
+    "objectID": "projects/ccr/index.html#mi-aporte-y-método",
+    "href": "projects/ccr/index.html#mi-aporte-y-método",
+    "title": "Reconocimiento de alga crustosa coralina rosada (CCR)",
+    "section": "Mi aporte y método",
+    "text": "Mi aporte y método\nTrabajo con recortes etiquetados que indican si aparece CCR. Comparo modelos basados en ResNet y DINOv2 para clasificar esos recortes. Separo los datos por grupos para que las fotos relacionadas queden juntas y las de evaluación no estén representadas por imágenes relacionadas en el entrenamiento."
+  },
+  {
+    "objectID": "projects/ccr/index.html#de-un-recorte-a-una-superficie",
+    "href": "projects/ccr/index.html#de-un-recorte-a-una-superficie",
+    "title": "Reconocimiento de alga crustosa coralina rosada (CCR)",
+    "section": "De un recorte a una superficie",
+    "text": "De un recorte a una superficie\n\n\n\nClasificación y superficie en una cuadrícula sintética\n\n\nLa clasificación indica si un recorte contiene CCR. Para estimar cobertura se necesita localizar la zona ocupada y calcular su proporción respecto del fondo visible. La segmentación es una vía en estudio para delimitar esa zona."
+  },
+  {
+    "objectID": "projects/ccr/index.html#estado-y-límites",
+    "href": "projects/ccr/index.html#estado-y-límites",
+    "title": "Reconocimiento de alga crustosa coralina rosada (CCR)",
+    "section": "Estado y límites",
+    "text": "Estado y límites\nLa baja presencia de CCR reduce los ejemplos positivos y limita la evaluación del método. La figura explica el método con datos sintéticos. La cobertura y la segmentación siguen en estudio."
   },
   {
     "objectID": "projects/kerr/index.html",
