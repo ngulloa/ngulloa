@@ -1,0 +1,26 @@
+---
+title: Reconocimiento de alga crustosa coralina rosada (CCR)
+description: Comparación de modelos de visión por computador en fotografías submarinas para estudiar cómo estimar la cobertura de CCR.
+categories: [Visión por computador, Investigación aplicada]
+image: ../../assets/proyectos/ccr/cuadricula.svg
+image-alt: Cuadrícula sintética que distingue clasificar recortes de medir superficie.
+toc: false
+---
+
+## Problema
+
+Comparo modelos de visión por computador para identificar CCR en fotografías submarinas. El objetivo es estimar qué porcentaje del fondo cubre el alga.
+
+## Mi aporte y método
+
+Trabajo con recortes etiquetados que indican si aparece CCR. Comparo modelos basados en ResNet y DINOv2 para clasificar esos recortes. Separo los datos por grupos para que las fotos relacionadas queden juntas y las de evaluación no estén representadas por imágenes relacionadas en el entrenamiento.
+
+## De un recorte a una superficie
+
+![Clasificación y superficie en una cuadrícula sintética](../../assets/proyectos/ccr/cuadricula.svg){fig-alt="El ejemplo de la izquierda destaca un recorte para clasificarlo. El de la derecha distingue la zona rosa dentro del recorte para ilustrar qué superficie se mediría." width=560}
+
+La clasificación indica si un recorte contiene CCR. Para estimar cobertura se necesita localizar la zona ocupada y calcular su proporción respecto del fondo visible. La segmentación es una vía en estudio para delimitar esa zona.
+
+## Estado y límites
+
+La baja presencia de CCR reduce los ejemplos positivos y limita la evaluación del método. La figura explica el método con datos sintéticos. La cobertura y la segmentación siguen en estudio.

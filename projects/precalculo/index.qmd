@@ -38,5 +38,5 @@ Sitio público con siete temas y visualizaciones interactivas del círculo unita
 
 ## Enlaces
 
-- [Visitar sitio](https://ngulloa.github.io/Precalculo/).
-- [Repositorio](https://github.com/ngulloa/Precalculo).
+- [Visitar sitio](https://ustudyopen.github.io/precalculo/).
+- [Repositorio](https://github.com/UStudyOpen/precalculo).

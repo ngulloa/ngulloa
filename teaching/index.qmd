@@ -19,7 +19,7 @@ Realizo clases de apoyo universitario en matemática, física, programación y c
 Explicaciones, ejemplos, ejercicios y visualizaciones sobre inducción, sucesiones y sumatorias, teorema del binomio, trigonometría, rectas, circunferencia y parábola.
 
 ::: {.resource-actions}
-[Abrir Precálculo interactivo](https://ngulloa.github.io/Precalculo/)
+[Abrir Precálculo interactivo](https://ustudyopen.github.io/precalculo/)
 
 [Ver ficha de Precálculo](../projects/precalculo/index.qmd)
 :::

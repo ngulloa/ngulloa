@@ -1,18 +1,12 @@
 ---
 title: Contacto
-description: Contacto de Nicolás Ulloa Gatica.
+description: Contacto de Nicolás Ulloa Gatica para proyectos de software, análisis de procesos e investigación aplicada.
 toc: false
 body-classes: contact-page
 ---
 
+Puedes escribirme para conversar sobre proyectos de software, análisis de procesos, investigación aplicada o clases de apoyo universitario. Mi trabajo público está disponible en GitHub.
+
 ```{=html}
-<div class="contact-intro">
-<img class="contact-avatar" src="assets/perfil/contacto-avatar.webp" alt="" width="64" height="64">
-<p>Si quieres conversar sobre un proyecto de software, un sitio en WordPress o clases de apoyo universitario, puedes escribirme. También puedes revisar mi trabajo público en GitHub.</p>
-</div>
-<dl class="contact-options">
-<div><dt>Correo</dt><dd><a href="mailto:ngulloa@uc.cl">ngulloa@uc.cl</a></dd></div>
-<div><dt>WhatsApp</dt><dd><a href="https://wa.me/56974136418">+56 9 7413 6418</a></dd></div>
-<div><dt>GitHub</dt><dd><a href="https://github.com/ngulloa">@ngulloa</a></dd></div>
-</dl>
+<!-- contactos-pagina -->
 ```

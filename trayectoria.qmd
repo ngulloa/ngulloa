@@ -1,36 +1,32 @@
 ---
 title: Trayectoria
-description: Experiencia, formación y habilidades de Nicolás Ulloa Gatica.
+description: Formación, investigación, colaboraciones y docencia de Nicolás Ulloa Gatica.
 toc: true
 ---
 
-Mi formación combina Ciencias de la Ingeniería, física y sistemas de información. Desarrollo software y sitios web, colaboro en proyectos de investigación y creo recursos educativos.
+## Formación
 
-## Experiencia
+Estudio Ingeniería en la **Pontificia Universidad Católica de Chile**, con Major en Física y Minor en Tecnologías de la Información. Mi meta es titularme en Ingeniería Civil en Computación.
 
-### Asistente técnico y programador · LIF, UC
+## Investigación y colaboraciones
 
-A octubre de 2026, cuento con tres años de colaboración como asistente técnico y programador en el Laboratorio de Lenguaje, Interacción y Fenomenología de la Pontificia Universidad Católica de Chile, trabajando con equipos interdisciplinarios.
+### Laboratorio de Lenguaje, Interacción y Fenomenología, UC
 
-Proyectos relacionados: [sitio institucional del LIF](projects/lif-web/index.qmd) y [visión por computación en imágenes térmicas](projects/termografia-yolov5/index.qmd).
+A octubre de 2026, cuento con tres años de colaboración como asistente técnico y programador en el Laboratorio de Lenguaje, Interacción y Fenomenología de la Pontificia Universidad Católica de Chile. Trabajé con equipos interdisciplinarios y participé en el desarrollo de su [sitio institucional](projects/lif-web/index.qmd).
 
-### Desarrollo de software y sitios web
+### Investigación aplicada
 
-Desarrollo software para gestión de procesos y soluciones de backend y frontend. También construyo sitios en WordPress, incluyendo landing pages y comercio electrónico, y trabajo en inteligencia artificial, visión por computación y reconocimiento de imágenes.
+Comparo modelos de visión por computador sobre recortes anotados para estudiar la [cobertura de CCR](projects/ccr/index.qmd). También he trabajado en [reconocimiento de imágenes térmicas con YOLOv5](projects/termografia-yolov5/index.qmd) y participé en un proyecto semestral sobre el [efecto Kerr](projects/kerr/index.qmd).
 
-### Física y gestión de procesos
+### Software y gestión de procesos
 
-He participado en un [proyecto semestral sobre el efecto Kerr](projects/kerr/index.qmd), en la [mejora de procesos de urbanismo municipal](projects/procesos-urbanismo/index.qmd) y en una [propuesta de modelación para retiro de voluminosos en Pudahuel](projects/voluminosos-pudahuel/index.qmd).
+Uso Python para programación científica y análisis. El [repositorio de métodos numéricos](https://github.com/ngulloa/metodos_numericos_qm) reúne mis implementaciones de Prüfer y Shooting. Desarrollo software para gestión de procesos y sitios en WordPress.
+
+En gestión, dirijo el diseño del [flujo de asignación de carga académica](projects/carga-academica/index.qmd). También he participado en proyectos de [procesos de urbanismo municipal](projects/procesos-urbanismo/index.qmd) y [retiro de voluminosos en Pudahuel](projects/voluminosos-pudahuel/index.qmd).
 
 ## Participación estudiantil
 
-Participé durante un año en la organización del capítulo estudiantil SIAM-PUC, colaborando en la redacción de estatutos y su funcionamiento junto a otros cuatro compañeros. Me desempeñé como tesorero en una de sus directivas.
-
-SIAM corresponde a Society for Industrial and Applied Mathematics. El cargo figura en el [historial del capítulo](https://sites.google.com/uc.cl/capitulosiampuc/acerca).
-
-## Formación
-
-Estudiante de la Pontificia Universidad Católica de Chile, en vías de titulación como Ingeniero Civil en Computación. Mi formación en Ciencias de la Ingeniería combina física y sistemas de información.
+Participé durante un año en la organización del capítulo estudiantil SIAM-PUC, colaborando en la redacción de estatutos y su funcionamiento junto a otros cuatro compañeros. Me desempeñé como tesorero en una de sus directivas. El cargo figura en el [historial del capítulo de la Society for Industrial and Applied Mathematics](https://sites.google.com/uc.cl/capitulosiampuc/acerca).
 
 ## Habilidades
 
@@ -40,9 +36,9 @@ Estudiante de la Pontificia Universidad Católica de Chile, en vías de titulaci
 | Desarrollo y datos | Django, PostgreSQL, backend y frontend |
 | Desarrollo web | WordPress, Quarto |
 | Colaboración | Git, GitHub |
-| IA e imágenes | YOLOv5, visión por computación y reconocimiento de imágenes |
+| IA e imágenes | YOLOv5, visión por computador y reconocimiento de imágenes |
 | Electrónica y prototipado | Arduino y programación de ESP32 |
-| Conocimientos complementarios | C y Kotlin, con menor experiencia |
+| Conocimientos complementarios | C y Kotlin |
 
 ## Docencia
 

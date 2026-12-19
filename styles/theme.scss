@@ -84,6 +84,20 @@ $tooltip-color: $text-primary;
 
 :root {
   color-scheme: dark;
+  --canvas: #{$graphite-950};
+  --surface-soft: #{$graphite-900};
+  --surface: #{$graphite-850};
+  --surface-strong: #{$graphite-800};
+  --border: #{$graphite-700};
+  --ink: #{$text-primary};
+  --muted: #{$text-secondary};
+  --accent: #{$petroleum-400};
+  --accent-emphasis: #{$petroleum-300};
+  --info: #{$steel-blue};
+  --focus: #{$focus-color};
+  --shadow: #{$surface-shadow};
+  --skill-edge: #667773;
+  --contrast-accent: #101617;
   --color-graphite-950: #{$graphite-950};
   --color-graphite-850: #{$graphite-850};
   --color-steel-blue: #{$steel-blue};
@@ -96,8 +110,8 @@ $tooltip-color: $text-primary;
 }
 
 body {
-  background-color: $graphite-950;
-  color: $text-primary;
+  background-color: var(--canvas);
+  color: var(--ink);
   font-family: $font-family-sans-serif;
   font-size: $font-size-base;
   line-height: $line-height-base;
@@ -110,7 +124,7 @@ h3,
 h4,
 h5,
 h6 {
-  color: $text-primary;
+  color: var(--ink);
   font-weight: $headings-font-weight;
   letter-spacing: -0.02em;
   text-wrap: balance;
@@ -137,10 +151,76 @@ small,
 .small,
 .text-muted,
 .quarto-title-meta {
-  color: $text-secondary;
+  color: var(--muted);
 }
 
 ::selection {
-  background: $petroleum-400;
-  color: $graphite-950;
+  background: var(--accent);
+  color: var(--canvas);
+}
+
+:root[data-portfolio-theme="light"] {
+  color-scheme: light;
+  --canvas: #fff;
+  --surface-soft: #f4f7f6;
+  --surface: #fff;
+  --surface-strong: #edf3f1;
+  --border: #cbd8d5;
+  --ink: #142624;
+  --muted: #425955;
+  --accent: #146358;
+  --accent-emphasis: #0c5147;
+  --info: #325884;
+  --focus: #125e54;
+  --shadow: 0 1rem 2.75rem rgba(26, 59, 54, .07);
+  --skill-edge: #899f9a;
+  --contrast-accent: #fff;
+  --bs-body-color: var(--ink);
+  --bs-body-color-rgb: 20, 38, 36;
+  --bs-body-bg: var(--canvas);
+  --bs-body-bg-rgb: 255, 255, 255;
+  --bs-emphasis-color: var(--ink);
+  --bs-emphasis-color-rgb: 20, 38, 36;
+  --bs-secondary-color: var(--muted);
+  --bs-secondary-bg: var(--surface-strong);
+  --bs-tertiary-color: var(--muted);
+  --bs-tertiary-bg: var(--surface-soft);
+  --bs-border-color: var(--border);
+  --bs-border-color-translucent: var(--border);
+  --bs-link-color: var(--accent);
+  --bs-link-color-rgb: 20, 99, 88;
+  --bs-link-hover-color: var(--accent-emphasis);
+  --bs-link-hover-color-rgb: 12, 81, 71;
+  --bs-code-color: var(--accent-emphasis);
+  --bs-highlight-color: var(--ink);
+  --bs-highlight-bg: var(--surface-strong);
+}
+
+:root {
+  --color-graphite-950: var(--canvas);
+  --color-graphite-850: var(--surface);
+  --color-steel-blue: var(--info);
+  --color-petroleum: var(--accent);
+}
+
+::selection { color: var(--contrast-accent); }
+
+:root[data-portfolio-theme="light"] {
+  .navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath stroke='%23142624' stroke-linecap='round' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+  }
+
+  :is(pre, code, div.sourceCode) {
+    background-color: var(--surface-strong);
+    color: var(--ink);
+  }
+
+  pre code.sourceCode > span { color: var(--ink); }
+  code span:is(.co, .cv, .do, .an, .in) { color: #475d59; }
+  code span:is(.st, .vs, .ch, .at) { color: #80502a; }
+  code span:is(.kw, .cf, .bu, .fu, .im, .ot, .dt) { color: #594177; }
+  code span:is(.dv, .bn, .fl, .cn, .op, .sc) { color: #145b69; }
+  code span:is(.er, .al, .wa) { color: #8c302e; }
+
+  .aa-DetachedOverlay { background: rgba(20, 38, 36, .38); }
 }

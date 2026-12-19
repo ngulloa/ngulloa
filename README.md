@@ -1,25 +1,21 @@
 # Portafolio de Nicolás Ulloa Gatica
 
-Sitio estático en Quarto. El portafolio presenta siete proyectos con páginas propias; los recursos educativos son una sección secundaria.
+Sitio estático en Quarto con nueve fichas de proyectos, trayectoria, material docente y contacto.
 
-## Estructura
+## Edición
 
-- `index.qmd`: presentación, perfil y tres proyectos destacados.
-- `projects/index.qmd` y `projects/*/index.qmd`: catálogo con Listing nativo y siete fichas.
-- `trayectoria.qmd`, `teaching/index.qmd`, `contacto.qmd`: experiencia, recursos y contacto.
-- `assets/` y `downloads/`: imágenes reales, gráficos y las dos guías originales.
-- `styles/`: tema grafito y verde petróleo, layout responsive y componentes.
-- `docs/`: documentación de implementación, fuera del render.
+- `index.qmd` contiene la presentación, «Actualmente» y los proyectos destacados.
+- `projects/index.qmd` define el catálogo. Cada ficha se edita en `projects/<proyecto>/index.qmd`.
+- `trayectoria.qmd`, `teaching/index.qmd` y `contacto.qmd` reúnen formación, colaboraciones, docencia y contacto.
+- `datos/contacto.json` y `datos/habilidades.json` contienen los datos del perfil.
+- Para activar Experiencia en Inicio, añade entradas a `datos/experiencia.json` siguiendo `datos/experiencia.ejemplo.json`. Incluye una URL de evidencia y su texto descriptivo. Con el arreglo vacío se omiten el bloque y su enlace.
+- `_quarto.yml` define la navegación, el buscador y las rutas publicables. El selector de tema está en `includes/theme.html` y la apariencia en `styles/`.
 
-La navegación, búsqueda, recursos y lista de fuentes renderizadas se definen en `_quarto.yml`. Inicio usa `page-layout: custom`; las demás páginas usan el layout de artículo de Quarto. Las fichas sin recurso visual se muestran como texto, sin miniatura de relleno. El avatar genérico de `assets/profile/` queda solo como respaldo no utilizado.
-
-## Desarrollo local
+## Desarrollo y publicación
 
 ```sh
 quarto render
 quarto preview
 ```
 
-`_site/` es la salida estática para revisión o despliegue en GitHub Pages; `.quarto/` y `_site/` están ignorados por Git. No hay `site-url` porque aún no se ha elegido una URL de publicación. No se necesita servidor de aplicación.
-
-Los cinco casos adicionales del paquete de entrega permanecen como borradores fuera del sitio activo. Su selección y aporte personal siguen sin precisarse.
+`main` contiene las fuentes y `gh-pages` recibe el resultado del render para servirlo bajo [GitHub Pages](https://ngulloa.github.io/ngulloa/). `_site/` y `.quarto/` están ignorados en las fuentes.

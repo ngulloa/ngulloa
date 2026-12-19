@@ -29,6 +29,8 @@ WordPress.
 
 Sitio web público con secciones de equipo, proyectos, publicaciones y contacto.
 
+El alcance documentado es el sitio informativo público. La captura muestra la navegación y los accesos que se implementaron.
+
 ## Imágenes del proyecto
 
 ![Sitio institucional del LIF](../../assets/proyectos/lif/lif-portada.jpg){fig-alt="Portada del sitio del LIF, con navegación, título institucional y accesos a proyectos y contacto."}

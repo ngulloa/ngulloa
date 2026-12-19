@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 315" width="560" height="315">
+  <defs>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0v44" fill="none" stroke="#658381" stroke-width="2"/>
+    </pattern>
+    <path id="area" d="M57 43c9-9 20-7 26 4s-3 14-1 27-12 22-24 19-7-15-19-15-10-14 0-17 12-12 18-18Z"/>
+    <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+      <rect width="6" height="6" fill="#e294a8"/>
+      <path d="M0 0v6" stroke="#7d3b51" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <rect width="560" height="315" fill="#1d3435"/>
+  <g font-family="system-ui, sans-serif" text-anchor="middle">
+    <text x="280" y="49" fill="#c3ded8" font-size="19">Cuadrícula sintética</text>
+    <g transform="translate(84 77)">
+      <rect width="132" height="132" fill="#294649"/>
+      <use href="#area" fill="#e294a8"/>
+      <rect width="132" height="132" fill="url(#grid)" stroke="#658381"/>
+      <rect x="44" y="44" width="44" height="44" fill="none" stroke="#fff3d3" stroke-width="3"/>
+    </g>
+    <path d="M256 143h48m-8-8 8 8-8 8" fill="none" stroke="#8ccfc0" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+    <g transform="translate(344 77)">
+      <svg width="132" height="132" viewBox="44 44 44 44">
+        <rect x="44" y="44" width="44" height="44" fill="#294649"/>
+        <use href="#area" fill="url(#hatch)"/>
+      </svg>
+      <rect width="132" height="132" fill="none" stroke="#fff3d3" stroke-width="2"/>
+    </g>
+    <g fill="#f1faf7" font-size="19" font-weight="600">
+      <text x="150" y="244">Clasificar recorte</text>
+      <text x="410" y="244">Estimar superficie</text>
+    </g>
+    <text x="280" y="283" fill="#c3ded8" font-size="15">Rosa: zona que representa CCR</text>
+  </g>
+</svg>

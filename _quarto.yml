@@ -11,8 +11,16 @@ project:
 
 lang: es
 
+filters:
+  - includes/portfolio.lua
+
 website:
   title: "Nicolás Ulloa Gatica"
+  site-url: https://ngulloa.github.io/ngulloa/
+  favicon: assets/ui/favicon.svg
+  description: Portafolio de software, automatización y visión por computador.
+  open-graph: true
+  twitter-card: true
   navbar:
     search: true
     left:
@@ -35,6 +43,7 @@ website:
 
 format:
   html:
+    include-in-header: includes/theme.html
     html-math-method: plain
     grid:
       body-width: 920px
@@ -43,3 +52,4 @@ format:
       - styles/theme.scss
       - styles/layout.scss
       - styles/components.scss
+      - styles/home.scss
